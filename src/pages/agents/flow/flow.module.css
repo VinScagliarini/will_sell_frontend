@@ -1,0 +1,1414 @@
+.page {
+  padding: var(--ws-space-5) var(--ws-space-5) var(--ws-space-6);
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.heroHeader {
+  display: flex;
+  gap: var(--ws-space-4);
+  padding: var(--ws-space-5);
+  /* WHY: tint decorativo indigo/pink hero — color-mix su transparent, nessun token DS equivalente */
+  background: linear-gradient(135deg,
+    color-mix(in srgb, #6366f1 8%, transparent),
+    color-mix(in srgb, #ec4899 6%, transparent));
+  border: 1px solid var(--ws-color-border-subtle);
+  border-radius: var(--ws-radius-lg);
+  margin-bottom: var(--ws-space-4);
+}
+
+.heroIcon {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(99, 102, 241, 0.15);
+  border-radius: 14px;
+  color: #6366f1;
+  flex-shrink: 0;
+}
+
+.heroTitle {
+  font-family: var(--ws-font-display);
+  font-size: 1.85rem;
+  font-weight: 800;
+  margin: 0 0 6px 0;
+  color: var(--ws-color-text-primary);
+  letter-spacing: -0.02em;
+}
+
+.heroLede {
+  font-family: var(--ws-font-body);
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--ws-color-text-muted);
+  margin: 0;
+}
+
+.heroLede strong {
+  color: var(--ws-color-text-primary);
+  font-weight: 700;
+}
+
+.glossaryHint {
+  font-family: var(--ws-font-body);
+  font-size: 0.82rem;
+  color: var(--ws-color-text-muted);
+  margin: 0 0 var(--ws-space-5) 0;
+  padding: var(--ws-space-2) var(--ws-space-3);
+  background: var(--ws-color-surface-raised);
+  border-radius: var(--ws-radius-sm, 6px);
+  border-left: 3px solid var(--ws-color-accent-primary);
+}
+
+.lanesStack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-5);
+}
+
+.lane {
+  background: var(--ws-color-surface-raised);
+  border: 1px solid var(--ws-color-border-subtle);
+  border-radius: var(--ws-radius-lg);
+  padding: var(--ws-space-5);
+}
+
+.laneHeader {
+  display: flex;
+  gap: var(--ws-space-3);
+  align-items: flex-start;
+  margin-bottom: var(--ws-space-4);
+}
+
+.laneDot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--lane-color);
+  box-shadow: 0 0 12px var(--lane-color);
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+
+.laneTitleBlock { flex: 1; }
+
+.laneTitle {
+  font-family: var(--ws-font-display);
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 0 0 6px 0;
+  color: var(--ws-color-text-primary);
+  letter-spacing: -0.01em;
+}
+
+.laneIntro {
+  font-family: var(--ws-font-body);
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--ws-color-text-muted);
+  margin: 0;
+}
+
+.stepsStack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-3);
+}
+
+.stepCard {
+  background: var(--ws-color-surface-base, rgba(15, 23, 42, 0.5));
+  border: 1px solid var(--ws-color-border-subtle);
+  border-radius: var(--ws-radius-md);
+  padding: var(--ws-space-4);
+}
+
+.stepHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--ws-space-3);
+  margin-bottom: var(--ws-space-3);
+}
+
+.stepNumber {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--lane-color);
+  color: white;
+  font-weight: 700;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.stepTitle {
+  font-family: var(--ws-font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--ws-color-text-primary);
+}
+
+.stepScreen {
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: 0.72rem;
+  color: var(--ws-color-text-muted);
+  margin: 2px 0 0 0;
+}
+
+.stepWhat {
+  font-family: var(--ws-font-body);
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--ws-color-text-primary);
+  margin: 0 0 var(--ws-space-3) 0;
+}
+
+.agentsRow,
+.sequenceBlock {
+  background: var(--ws-color-surface-raised);
+  border-radius: var(--ws-radius-sm, 6px);
+  padding: var(--ws-space-2) var(--ws-space-3);
+  margin-bottom: var(--ws-space-2);
+}
+
+.rowLabel {
+  display: block;
+  font-family: var(--ws-font-body);
+  font-size: 0.66rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--lane-color);
+  margin-bottom: 6px;
+}
+
+.chipList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.sequenceList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sequenceItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--ws-font-body);
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+.seqDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.seqAgent {
+  font-weight: 700;
+  color: var(--ws-color-text-primary);
+}
+
+.seqArrow {
+  color: var(--ws-color-text-muted);
+  font-weight: 700;
+}
+
+.seqAction {
+  color: var(--ws-color-text-muted);
+  flex: 1;
+}
+
+.kbInvoked,
+.kbSkipped {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: var(--ws-space-2) var(--ws-space-3);
+  border-radius: var(--ws-radius-sm, 6px);
+  font-family: var(--ws-font-body);
+  font-size: 0.82rem;
+  margin-top: var(--ws-space-2);
+}
+
+.kbInvoked {
+  background: color-mix(in srgb, #14b8a6 12%, transparent);
+  color: #5eead4;
+  border: 1px solid color-mix(in srgb, #14b8a6 30%, transparent);
+}
+
+.kbSkipped {
+  background: color-mix(in srgb, var(--ws-color-text-muted) 8%, transparent);
+  color: var(--ws-color-text-muted);
+  border: 1px solid var(--ws-color-border-subtle);
+}
+
+/* =========================================================
+   SPLIT LAYOUT — Mockup left / System details right
+   ========================================================= */
+.stepSplit {
+  display: grid;
+  grid-template-columns: minmax(280px, 360px) 1fr;
+  gap: var(--ws-space-4);
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .stepSplit { grid-template-columns: 1fr; }
+}
+
+.stepMockupCol,
+.stepDetailCol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-2);
+}
+
+.stepMockupLabel,
+.stepDetailLabel {
+  font-family: var(--ws-font-body);
+  font-size: 0.66rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--lane-color);
+  padding-bottom: 4px;
+  border-bottom: 1px dashed color-mix(in srgb, var(--lane-color) 30%, transparent);
+}
+
+/* =========================================================
+   MOCKUP — wireframe frame + zone styles
+   ========================================================= */
+.mockFrame {
+  background: var(--ws-color-surface-alt);
+  border: 1px solid var(--ws-color-border-subtle);
+  border-radius: 14px;
+  padding: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3), inset 0 0 0 1px rgba(255, 255, 255, 0.03);
+  position: relative;
+  overflow: hidden;
+}
+
+.mockLabel {
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: 0.62rem;
+  color: var(--ws-color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 4px 6px;
+  margin-bottom: 6px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 4px;
+  text-align: center;
+}
+
+.mockScreen {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px;
+  background: rgba(20, 30, 50, 0.4);
+  border-radius: 8px;
+  min-height: 280px;
+}
+
+.mockFallback {
+  padding: 20px;
+  text-align: center;
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: 0.7rem;
+  color: var(--ws-color-text-muted);
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px dashed var(--ws-color-border-subtle);
+  border-radius: 8px;
+}
+
+/* Greeting + tabs */
+.mockGreeting {
+  font-family: var(--ws-font-display);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #5eead4;
+  line-height: 1.3;
+  padding: 4px;
+}
+
+.mockGreetingSub {
+  color: var(--ws-color-text-primary);
+  font-size: 0.78rem;
+  font-weight: 400;
+}
+
+.mockTabs {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 6px;
+}
+
+.mockTab,
+.mockTabActive {
+  flex: 1;
+  padding: 5px 8px;
+  font-family: var(--ws-font-body);
+  font-size: 0.65rem;
+  text-align: center;
+  border-radius: 4px;
+  color: var(--ws-color-text-muted);
+  background: transparent;
+  white-space: nowrap;
+}
+
+.mockTabActive {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--ws-color-text-primary);
+  font-weight: 600;
+}
+
+/* Card */
+.mockCard {
+  /* WHY: tint dinamico via --mock-card-accent CSS custom property, non sostituibile con token statico */
+  background: linear-gradient(135deg,
+    color-mix(in srgb, var(--mock-card-accent, #6366f1) 18%, transparent),
+    color-mix(in srgb, var(--mock-card-accent, #6366f1) 6%, transparent));
+  border: 1px solid color-mix(in srgb, var(--mock-card-accent, #6366f1) 30%, transparent);
+  border-radius: 8px;
+  padding: 8px;
+  position: relative;
+}
+
+.mockCardTag {
+  display: inline-block;
+  padding: 2px 8px;
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: 0.6rem;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--ws-color-text-primary);
+  border-radius: 10px;
+  margin-bottom: 4px;
+}
+
+.mockCardTitle {
+  font-family: var(--ws-font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ws-color-text-primary);
+  line-height: 1.2;
+}
+
+.mockCardBody {
+  font-family: var(--ws-font-body);
+  font-size: 0.65rem;
+  color: var(--ws-color-text-muted);
+  margin-top: 4px;
+}
+
+.mockRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.mockGrid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.mockChips {
+  display: flex;
+  gap: 4px;
+  margin-top: 4px;
+  flex-wrap: wrap;
+}
+
+.mockChips span {
+  padding: 2px 6px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  font-size: 0.58rem;
+  color: var(--ws-color-text-primary);
+}
+
+/* Bar */
+.mockBar {
+  width: 100%;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-top: 4px;
+}
+
+.mockBarFill {
+  height: 100%;
+  border-radius: 3px;
+}
+
+/* Chat */
+.mockChatBox {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 6px;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 6px;
+  min-height: 90px;
+}
+
+.mockBubbleUser,
+.mockBubbleBuyer,
+.mockBubbleCoach {
+  padding: 5px 8px;
+  font-family: var(--ws-font-body);
+  font-size: 0.68rem;
+  line-height: 1.4;
+  border-radius: 8px;
+  max-width: 85%;
+}
+
+.mockBubbleUser {
+  background: color-mix(in srgb, #5eead4 15%, transparent);
+  color: var(--ws-color-text-primary);
+  align-self: flex-end;
+  border-bottom-right-radius: 2px;
+}
+
+.mockBubbleBuyer {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--ws-color-text-primary);
+  align-self: flex-start;
+  border-bottom-left-radius: 2px;
+}
+
+.mockBubbleCoach {
+  background: color-mix(in srgb, #6366f1 18%, transparent);
+  color: var(--ws-color-text-primary);
+  align-self: flex-start;
+  border-bottom-left-radius: 2px;
+}
+
+.mockChatHeader {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px;
+  font-size: 0.7rem;
+  color: var(--ws-color-text-primary);
+}
+
+.mockChatAvatar {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #fb7185;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.7rem;
+  color: white;
+}
+
+.mockChatMeta {
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: 0.6rem;
+  color: var(--ws-color-text-muted);
+}
+
+.mockChatHints {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 6px;
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: 0.6rem;
+  color: #10b981;
+  background: rgba(16, 185, 129, 0.06);
+  border-radius: 4px;
+}
+
+.mockInput {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--ws-color-border-subtle);
+  border-radius: 18px;
+  font-family: var(--ws-font-body);
+  font-size: 0.7rem;
+  color: var(--ws-color-text-muted);
+}
+
+.mockInput span {
+  flex: 1;
+}
+
+/* Brief / debrief */
+.mockBriefHero {
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.mockBriefTag {
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: 0.58rem;
+  color: var(--ws-color-text-muted);
+  letter-spacing: 0.06em;
+}
+
+.mockBriefTitle {
+  font-family: var(--ws-font-display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--ws-color-text-primary);
+}
+
+.mockBriefMeta {
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: 0.6rem;
+  color: var(--ws-color-text-muted);
+}
+
+.mockBriefBody {
+  font-family: var(--ws-font-body);
+  font-size: 0.68rem;
+  line-height: 1.5;
+  color: var(--ws-color-text-primary);
+}
+
+.mockBriefBody p {
+  margin: 0 0 4px 0;
+}
+
+.mockDebriefText {
+  font-family: var(--ws-font-body);
+  font-size: 0.7rem;
+  line-height: 1.5;
+  color: var(--ws-color-text-primary);
+  padding: 6px;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 6px;
+  font-style: italic;
+}
+
+.mockHighlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.mockHighlights span {
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: 0.58rem;
+  padding: 2px 6px;
+  background: rgba(99, 102, 241, 0.12);
+  color: #a5b4fc;
+  border-radius: 10px;
+}
+
+.mockCtaPrimary {
+  padding: 8px;
+  background: var(--ws-color-brand);
+  color: #0f172a;
+  font-family: var(--ws-font-display);
+  font-weight: 700;
+  font-size: 0.75rem;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.mockSuggestMission {
+  padding: 6px 8px;
+  background: color-mix(in srgb, #a855f7 18%, transparent);
+  border-radius: 4px;
+  font-size: 0.65rem;
+  color: var(--ws-color-text-primary);
+}
+
+/* Filters */
+.mockFilters {
+  display: flex;
+  gap: 4px;
+}
+
+.mockFilters span,
+.mockFilterActive {
+  padding: 3px 8px;
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: 0.6rem;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 10px;
+  color: var(--ws-color-text-muted);
+}
+
+.mockFilterActive {
+  background: rgba(94, 234, 212, 0.18);
+  color: #5eead4;
+}
+
+/* Score */
+.mockScoreBig {
+  font-family: var(--ws-font-display);
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #5eead4;
+  text-align: center;
+  letter-spacing: -0.02em;
+}
+
+.mockScoreLabel {
+  text-align: center;
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: 0.62rem;
+  color: var(--ws-color-text-muted);
+  margin-bottom: 6px;
+}
+
+.mockScoreList {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mockScoreRow {
+  display: grid;
+  grid-template-columns: 70px 1fr 28px;
+  gap: 6px;
+  align-items: center;
+  font-family: var(--ws-font-body);
+  font-size: 0.65rem;
+}
+
+.mockScoreDim {
+  color: var(--ws-color-text-primary);
+}
+
+.mockScoreVal {
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  color: var(--ws-color-text-muted);
+  text-align: right;
+}
+
+/* Manager dashboard */
+.mockDashRow,
+.mockDashTitle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--ws-font-body);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--ws-color-text-primary);
+  padding: 4px;
+}
+
+.mockTableRows {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 4px 6px;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 4px;
+}
+
+.mockTableRow {
+  display: grid;
+  grid-template-columns: 50px 1fr 30px 60px;
+  gap: 4px;
+  font-family: var(--ws-font-body);
+  font-size: 0.62rem;
+  color: var(--ws-color-text-primary);
+  padding: 3px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.mockTableRow:last-child {
+  border-bottom: none;
+}
+
+.mockMiniList {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: 0.62rem;
+  color: var(--ws-color-text-muted);
+}
+
+.mockMiniList span {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Admin wizard */
+.mockWizardSteps {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mockWizardStep,
+.mockWizardStepActive {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 8px;
+  font-family: var(--ws-font-body);
+  font-size: 0.68rem;
+  color: var(--ws-color-text-muted);
+  border-radius: 4px;
+}
+
+.mockWizardStepActive {
+  background: color-mix(in srgb, #5eead4 15%, transparent);
+  color: var(--ws-color-text-primary);
+}
+
+.mockWizardNum {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 0.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mockWizardStepActive .mockWizardNum {
+  background: #5eead4;
+  color: #0f172a;
+  font-weight: 700;
+}
+
+/* Admin KB upload */
+.mockUploadZone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 20px;
+  border: 2px dashed var(--ws-color-border-subtle);
+  border-radius: 8px;
+  color: var(--ws-color-text-muted);
+  font-family: var(--ws-font-body);
+  font-size: 0.78rem;
+}
+
+.mockUploadHint {
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: 0.6rem;
+}
+
+/* Background — Governance mockup */
+.mockGovHero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 16px 8px;
+}
+
+.mockGovTitle {
+  font-family: var(--ws-font-display);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--ws-color-text-primary);
+}
+
+.mockGovSub {
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: 0.6rem;
+  color: var(--ws-color-text-muted);
+}
+
+.mockDeescLevels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+}
+
+.mockL0,
+.mockL1,
+.mockL2,
+.mockL3 {
+  padding: 4px 8px;
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: 0.62rem;
+  font-weight: 700;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.mockL0 { background: rgba(16, 185, 129, 0.18); color: #6ee7b7; }
+.mockL1 { background: rgba(245, 158, 11, 0.18); color: #fcd34d; }
+.mockL2 { background: rgba(249, 115, 22, 0.18); color: #fdba74; }
+.mockL3 { background: rgba(239, 68, 68, 0.18); color: #fca5a5; }
+
+/* =========================================================
+   PHONE FRAME — wrap intorno al mockup
+   ========================================================= */
+.phoneFrame {
+  width: 100%;
+  max-width: 280px;
+  aspect-ratio: 9 / 18;
+  margin: 0 auto;
+  background: var(--ws-color-bg);
+  border-radius: 36px;
+  padding: 10px;
+  box-shadow:
+    0 24px 48px rgba(0, 0, 0, 0.5),
+    inset 0 0 0 2px rgba(255, 255, 255, 0.08),
+    inset 0 0 0 4px rgba(0, 0, 0, 0.5);
+  position: relative;
+  overflow: hidden;
+}
+
+.phoneNotch {
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 18px;
+  background: #000;
+  border-radius: 12px;
+  z-index: 2;
+}
+
+.phoneScreen {
+  width: 100%;
+  height: 100%;
+  background: var(--ws-color-bg);
+  border-radius: 28px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.phoneStatusBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 18px 4px;
+  font-family: var(--ws-font-body);
+  font-size: 0.6rem;
+  font-weight: 600;
+  color: var(--ws-color-text-primary);
+}
+
+.phoneStatusIcons {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.phoneSignal {
+  width: 12px;
+  height: 8px;
+  /* mask CSS, functional — simula barre segnale via gradient + clip-path */
+  background: linear-gradient(to right,
+    var(--ws-color-text-primary) 25%,
+    var(--ws-color-text-primary) 50%,
+    var(--ws-color-text-primary) 75%,
+    rgba(255, 255, 255, 0.3) 100%);
+  clip-path: polygon(0% 100%, 25% 60%, 50% 30%, 75% 10%, 100% 0%, 100% 100%);
+}
+
+.phoneWifi {
+  width: 10px;
+  height: 8px;
+  border-radius: 50% 50% 0 0;
+  border: 1.5px solid var(--ws-color-text-primary);
+  border-bottom: none;
+  position: relative;
+}
+
+.phoneBattery {
+  width: 18px;
+  height: 8px;
+  border: 1px solid var(--ws-color-text-primary);
+  border-radius: 2px;
+  /* mask CSS, functional — simula livello batteria via hard-stop gradient */
+  background:
+    linear-gradient(to right, var(--ws-color-text-primary) 75%, transparent 75%) center / 100% 60% no-repeat;
+  position: relative;
+}
+
+.phoneBattery::after {
+  content: '';
+  position: absolute;
+  right: -3px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 2px;
+  height: 4px;
+  background: var(--ws-color-text-primary);
+  border-radius: 0 1px 1px 0;
+}
+
+.phoneHomeIndicator {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 2px;
+  z-index: 3;
+}
+
+/* Quando il mockup è dentro un phone frame, lo screen interno deve essere
+   compresso senza padding-top extra. Override .mockScreen quando dentro .phoneScreen */
+.phoneScreen .mockScreen {
+  min-height: 0;
+  flex: 1;
+  padding: 8px;
+  overflow-y: auto;
+  border-radius: 0;
+}
+
+.phoneScreen .mockLabel {
+  display: none; /* il phone frame stesso fa da label visiva, no duplicato */
+}
+
+/* Mockup wireframe per Background non sono "app screens": niente phone frame.
+   Usano sfondo neutro come overlay astratto. Lo gestiremo con un flag. */
+
+/* =========================================================
+   VIEW TABS (Utente / Manager / Governance)
+   ========================================================= */
+.viewTabs {
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--ws-color-surface-raised);
+  border-radius: var(--ws-radius-md);
+  margin-bottom: var(--ws-space-4);
+  flex-wrap: wrap;
+}
+
+.viewTab,
+.viewTabActive {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: var(--ws-radius-sm, 6px);
+  font-family: var(--ws-font-body);
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: transparent;
+  color: var(--ws-color-text-muted);
+  border: 1px solid transparent;
+  transition: all 0.18s ease;
+}
+
+.viewTab:hover {
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--ws-color-text-primary);
+}
+
+.viewTabActive {
+  background: color-mix(in srgb, var(--view-color) 16%, transparent);
+  color: var(--view-color);
+  border-color: color-mix(in srgb, var(--view-color) 40%, transparent);
+}
+
+/* =========================================================
+   STEPS GRID (phone cards layout, 2-3 col responsive)
+   ========================================================= */
+.stepsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--ws-space-4);
+}
+
+/* Card refactor — solo phone + header */
+.stepCard {
+  background: var(--ws-color-surface-base, rgba(15, 23, 42, 0.5));
+  border: 1px solid var(--ws-color-border-subtle);
+  border-radius: var(--ws-radius-md);
+  padding: var(--ws-space-3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-3);
+  scroll-margin-top: 90px;
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.stepCardHighlight {
+  border-color: var(--lane-color);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--lane-color) 35%, transparent),
+              0 8px 24px color-mix(in srgb, var(--lane-color) 25%, transparent);
+  animation: stepCardPulse 2s ease-out 1;
+}
+
+@keyframes stepCardPulse {
+  0%   { box-shadow: 0 0 0 0   color-mix(in srgb, var(--lane-color) 65%, transparent); }
+  60%  { box-shadow: 0 0 0 12px color-mix(in srgb, var(--lane-color) 0%, transparent); }
+  100% { box-shadow: 0 0 0 3px color-mix(in srgb, var(--lane-color) 35%, transparent),
+                     0 8px 24px color-mix(in srgb, var(--lane-color) 25%, transparent); }
+}
+
+.stepHeadText {
+  flex: 1;
+}
+
+.stepInfoBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  font-family: var(--ws-font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  background: color-mix(in srgb, var(--lane-color) 16%, transparent);
+  color: var(--lane-color);
+  border: 1px solid color-mix(in srgb, var(--lane-color) 40%, transparent);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  flex-shrink: 0;
+}
+
+.stepInfoBtn:hover {
+  background: var(--lane-color);
+  color: white;
+}
+
+.stepMockupBtn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+  width: 100%;
+  transition: transform 0.18s ease;
+}
+
+.stepMockupBtn:hover {
+  transform: translateY(-2px);
+}
+
+.stepMockupBtn:hover .phoneFrame {
+  box-shadow:
+    0 32px 64px rgba(0, 0, 0, 0.6),
+    inset 0 0 0 2px color-mix(in srgb, var(--lane-color) 50%, rgba(255, 255, 255, 0.08)),
+    inset 0 0 0 4px rgba(0, 0, 0, 0.5);
+}
+
+/* =========================================================
+   SYSTEM PANEL (slide-in da destra, pattern Manager Console)
+   ========================================================= */
+.panelBackdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(3px);
+  border: none;
+  cursor: pointer;
+  z-index: 90;
+  animation: panelFadeIn 0.2s ease;
+}
+
+.systemPanel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(560px, 96vw);
+  background: var(--ws-color-surface-base, #0f172a);
+  border-left: 5px solid var(--lane-color);
+  box-shadow: -16px 0 40px rgba(0, 0, 0, 0.5);
+  padding: var(--ws-space-5);
+  overflow-y: auto;
+  z-index: 100;
+  animation: panelSlideIn 0.25s ease;
+}
+
+@keyframes panelFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes panelSlideIn {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+.systemPanelHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--ws-space-3);
+  padding-bottom: var(--ws-space-3);
+  border-bottom: 1px solid var(--ws-color-border-subtle);
+  margin-bottom: var(--ws-space-4);
+}
+
+.systemPanelHeadLeft {
+  display: flex;
+  gap: var(--ws-space-3);
+  flex: 1;
+  align-items: flex-start;
+}
+
+.systemPanelNumber {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--lane-color);
+  color: white;
+  font-family: var(--ws-font-display);
+  font-weight: 800;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.systemPanelEyebrow {
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--lane-color);
+  display: block;
+  margin-bottom: 2px;
+}
+
+.systemPanelTitle {
+  font-family: var(--ws-font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--ws-color-text-primary);
+  letter-spacing: -0.01em;
+}
+
+.systemPanelScreen {
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: 0.7rem;
+  color: var(--ws-color-text-muted);
+  margin: 2px 0 0 0;
+}
+
+.systemPanelClose {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: transparent;
+  border: 1px solid var(--ws-color-border-subtle);
+  color: var(--ws-color-text-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.systemPanelClose:hover {
+  background: var(--ws-color-surface-raised);
+  color: var(--ws-color-text-primary);
+}
+
+.systemPanelWhat {
+  font-family: var(--ws-font-body);
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--ws-color-text-primary);
+  margin: 0 0 var(--ws-space-4) 0;
+}
+
+.systemPanelSection {
+  margin-bottom: var(--ws-space-4);
+}
+
+.systemPanelSectionLabel {
+  display: block;
+  font-family: var(--ws-font-body);
+  font-size: 0.66rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--lane-color);
+  margin-bottom: var(--ws-space-2);
+}
+
+.systemPanelChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.systemPanelSequence {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.systemPanelSeqItem {
+  display: flex;
+  gap: var(--ws-space-2);
+  padding: var(--ws-space-2);
+  background: var(--ws-color-surface-raised);
+  border-radius: var(--ws-radius-sm, 6px);
+}
+
+.systemPanelSeqNumber {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--lane-color) 18%, transparent);
+  color: var(--lane-color);
+  font-family: var(--ws-font-display);
+  font-weight: 800;
+  font-size: 0.72rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.systemPanelSeqBody {
+  flex: 1;
+}
+
+.systemPanelSeqHead {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 2px;
+}
+
+.systemPanelSeqAction {
+  font-family: var(--ws-font-body);
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--ws-color-text-muted);
+  margin: 0;
+}
+
+/* =========================================================
+   DESKTOP FRAME — browser-like (per Manager/Admin)
+   ========================================================= */
+.desktopFrame {
+  width: 100%;
+  max-width: 380px;
+  margin: 0 auto;
+  background: var(--ws-color-bg);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  border: 1px solid var(--ws-color-border-subtle);
+}
+
+.desktopTopbar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  background: var(--ws-color-surface-raised);
+  border-bottom: 1px solid var(--ws-color-border-subtle);
+}
+
+.desktopDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.desktopUrlBar {
+  flex: 1;
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: 0.62rem;
+  color: var(--ws-color-text-muted);
+  padding: 3px 10px;
+  background: var(--ws-color-surface-base, rgba(15, 23, 42, 0.6));
+  border-radius: 4px;
+  text-align: center;
+  margin-left: 8px;
+}
+
+.desktopScreen {
+  background: var(--ws-color-bg);
+  padding: 8px;
+  min-height: 320px;
+}
+
+.desktopScreen .mockScreen {
+  border-radius: 6px;
+  min-height: 0;
+}
+
+/* =========================================================
+   PLAIN FRAME — meccaniche interne (no UI frame)
+   ========================================================= */
+.plainFrame {
+  width: 100%;
+  /* WHY: tint dinamico via --lane-color CSS custom property per colorare ogni lane — non sostituibile con token statico */
+  background: linear-gradient(180deg,
+    color-mix(in srgb, var(--lane-color, #ef4444) 6%, var(--ws-color-surface-base, #0f172a)),
+    var(--ws-color-surface-base, #0f172a));
+  border: 1px dashed color-mix(in srgb, var(--lane-color, #ef4444) 40%, transparent);
+  border-radius: var(--ws-radius-md);
+  padding: var(--ws-space-3);
+  min-height: 280px;
+  position: relative;
+}
+
+.plainFrame::before {
+  content: 'meccanica interna';
+  position: absolute;
+  top: -8px;
+  left: 12px;
+  padding: 2px 8px;
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--lane-color, #ef4444);
+  background: var(--ws-color-surface-base, #0f172a);
+  border: 1px solid color-mix(in srgb, var(--lane-color, #ef4444) 40%, transparent);
+  border-radius: 4px;
+}
+
+.plainLabel {
+  display: none;
+}
+
+.plainFrame .mockScreen {
+  background: transparent;
+  min-height: 0;
+  padding: 0;
+}

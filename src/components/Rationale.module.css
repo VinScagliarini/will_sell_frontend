@@ -1,0 +1,36 @@
+.inner {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--ws-space-3);
+}
+
+.icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--ws-radius-full);
+  background: color-mix(in srgb, var(--ws-color-brand) 18%, transparent);
+  color: var(--ws-color-brand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.label {
+  display: block;
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-label);
+  font-weight: var(--ws-font-weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: var(--ws-letter-spacing-wide);
+  color: var(--ws-color-brand);
+  margin-bottom: var(--ws-space-1);
+}
+
+.body {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body);
+  color: var(--ws-color-text);
+  line-height: var(--ws-line-height-loose);
+  margin: 0;
+}

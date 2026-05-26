@@ -1,0 +1,215 @@
+/* ============================================================
+   Bridge DS-AIplus legacy → Will Sell DS v2 (dark theme).
+   Si applica SOLO quando OnboardingBackend è dentro un body con classe ws-app
+   E il container ha classe ws-onboarding.
+
+   Permette all'onboarding wizard di adottare la palette dark v2 senza
+   riscrivere ogni step .jsx o le classi globali in app.css.
+   I token --app-*, --brand-*, --ds-* vengono ridefiniti localmente con
+   valori del DS v2.
+
+   Riferimento: docs/superpowers/figma-snapshots/2026-05-20/UI-REVIEW.md
+   (handoff §"Restyle Onboarding A1-A7")
+   ============================================================ */
+
+.ws-app .ws-onboarding {
+  /* === TOKEN REMAP — DS-AIplus → DS v2 === */
+  /* Neutrali */
+  --ds-cream:     transparent;            /* lascia passare il gradient radial dell'app */
+  --ds-ink:       var(--ws-color-text);
+  --ds-ink-soft:  var(--ws-color-text);
+  --ds-ink-muted: var(--ws-color-text-muted);
+  --ds-white:     var(--ws-color-slate-800);
+
+  /* Tipografia DS v2 */
+  --ds-font-body:    var(--ws-font-body);
+  --ds-font-display: var(--ws-font-display);
+
+  /* Brand */
+  --brand:               var(--ws-color-brand);
+  --brand-soft:          rgba(6, 203, 210, 0.18);
+  --brand-deep:          var(--ws-color-brand);
+  --brand-ink:           var(--ws-color-text);
+  --brand-ink-deep:      var(--ws-color-text);
+  --brand-glow:          var(--ws-color-brand-glow);
+  --brand-gradient-ink-card: linear-gradient(180deg, var(--ws-color-slate-900) 0%, #0E1A22 100%);
+
+  /* App tokens */
+  --app-bg:              transparent;
+  --app-surface:         var(--ws-color-slate-800);
+  --app-border:          var(--ws-color-border);
+  --app-border-soft:     var(--ws-color-border);
+  --app-text:            var(--ws-color-text);
+  --app-text-muted:      var(--ws-color-text-muted);
+  --app-text-subtle:     var(--ws-color-text-subtle);
+  --app-success:         var(--ws-color-success);
+  --app-success-soft:    rgba(6, 203, 210, 0.18);
+  --app-warning:         var(--ws-color-warning);
+  --app-warning-soft:    rgba(253, 184, 75, 0.18);
+  --app-danger:          var(--ws-color-danger);
+  --app-danger-soft:     rgba(242, 116, 111, 0.18);
+  --app-ai-accent:       var(--ws-color-info);
+  --app-ai-accent-soft:  rgba(150, 140, 255, 0.18);
+
+  font-family: var(--ws-font-body);
+  color: var(--ws-color-text);
+}
+
+/* ============================================================
+   FIX TITOLI: in app.css h1-h5 sono uppercase + colore --brand-ink.
+   Su dark vanno bianchi e leggibili.
+   ============================================================ */
+.ws-app .ws-onboarding h1,
+.ws-app .ws-onboarding h2,
+.ws-app .ws-onboarding h3,
+.ws-app .ws-onboarding h4,
+.ws-app .ws-onboarding h5 {
+  color: var(--ws-color-text);
+}
+
+/* ============================================================
+   SURFACES — sostituisci white/cream con slate scuri
+   ============================================================ */
+.ws-app .ws-onboarding .mockup,
+.ws-app .ws-onboarding .step-detail,
+.ws-app .ws-onboarding .sfida-card,
+.ws-app .ws-onboarding .archetype-cell,
+.ws-app .ws-onboarding .dropzone,
+.ws-app .ws-onboarding .rule-item,
+.ws-app .ws-onboarding .entity-list,
+.ws-app .ws-onboarding .add-card,
+.ws-app .ws-onboarding .leva-card,
+.ws-app .ws-onboarding .leva-row,
+.ws-app .ws-onboarding .ai-card,
+.ws-app .ws-onboarding .benefit-cell,
+.ws-app .ws-onboarding .seller-row,
+.ws-app .ws-onboarding .summary-block,
+.ws-app .ws-onboarding .scenario-preview {
+  background: var(--ws-color-slate-800);
+  border-color: var(--ws-color-border);
+  color: var(--ws-color-text);
+}
+
+.ws-app .ws-onboarding .form-section {
+  border-bottom-color: var(--ws-color-border);
+}
+
+/* Inputs scuri */
+.ws-app .ws-onboarding .input,
+.ws-app .ws-onboarding .select,
+.ws-app .ws-onboarding .textarea {
+  background: var(--ws-color-slate-900);
+  border-color: var(--ws-color-border);
+  color: var(--ws-color-text);
+}
+.ws-app .ws-onboarding .input::placeholder,
+.ws-app .ws-onboarding .textarea::placeholder {
+  color: var(--ws-color-text-subtle);
+}
+.ws-app .ws-onboarding .input:focus,
+.ws-app .ws-onboarding .select:focus,
+.ws-app .ws-onboarding .textarea:focus {
+  border-color: var(--ws-color-brand);
+  box-shadow: 0 0 0 3px var(--ws-color-brand-glow);
+}
+
+/* ============================================================
+   FORM LABELS + HINT
+   ============================================================ */
+.ws-app .ws-onboarding .form-label { color: var(--ws-color-text); }
+.ws-app .ws-onboarding .form-hint { color: var(--ws-color-text-muted); }
+.ws-app .ws-onboarding .form-label__req { color: var(--ws-color-danger); }
+
+/* ============================================================
+   TAG PILLS — adatta opacità su dark
+   ============================================================ */
+.ws-app .ws-onboarding .tag-pill {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--ws-color-text);
+}
+.ws-app .ws-onboarding .tag-pill--kept {
+  background: rgba(6, 203, 210, 0.18);
+  border-color: var(--ws-color-brand);
+  color: var(--ws-color-brand);
+}
+.ws-app .ws-onboarding .tag-pill--changed,
+.ws-app .ws-onboarding .tag-pill--ai {
+  background: rgba(150, 140, 255, 0.18);
+  border-color: var(--ws-color-info);
+  color: var(--ws-color-info);
+}
+.ws-app .ws-onboarding .tag-pill--new {
+  background: rgba(253, 184, 75, 0.18);
+  border-color: var(--ws-color-warning);
+  color: var(--ws-color-warning);
+}
+
+/* ============================================================
+   BUTTONS — adatta border / colors su dark
+   ============================================================ */
+.ws-app .ws-onboarding .btn {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: var(--ws-color-border-strong);
+  color: var(--ws-color-text);
+}
+.ws-app .ws-onboarding .btn:hover {
+  border-color: var(--ws-color-brand);
+  color: var(--ws-color-brand);
+}
+.ws-app .ws-onboarding .btn--primary {
+  background: var(--ws-color-brand);
+  color: var(--ws-color-text-on-brand);
+  border-color: var(--ws-color-brand);
+}
+.ws-app .ws-onboarding .btn--primary:hover {
+  filter: brightness(1.05);
+}
+.ws-app .ws-onboarding .btn--ghost {
+  background: transparent;
+  border-color: var(--ws-color-text);
+}
+
+/* ============================================================
+   WIZARD HEADER
+   ============================================================ */
+.ws-app .ws-onboarding .wizard__intro h1 {
+  color: var(--ws-color-brand);
+}
+.ws-app .ws-onboarding .wizard__intro .subtitle {
+  color: var(--ws-color-text-muted);
+}
+
+/* ============================================================
+   STATES — selected/hover specifici
+   ============================================================ */
+.ws-app .ws-onboarding .archetype-cell--selected,
+.ws-app .ws-onboarding .leva-card--selected,
+.ws-app .ws-onboarding .check-toggle--on {
+  background: rgba(6, 203, 210, 0.12);
+  border-color: var(--ws-color-brand);
+  color: var(--ws-color-text);
+}
+
+.ws-app .ws-onboarding .dropzone--uploaded {
+  border-color: var(--ws-color-success);
+  background: rgba(6, 203, 210, 0.08);
+}
+
+/* ============================================================
+   STEP NUMBER pill (mockup__step-num)
+   ============================================================ */
+.ws-app .ws-onboarding .mockup__step-num {
+  background: var(--ws-color-brand);
+  color: var(--ws-color-text-on-brand);
+}
+
+/* ============================================================
+   AI CARD — Step5 highlighted card
+   ============================================================ */
+.ws-app .ws-onboarding .ai-card {
+  background: rgba(150, 140, 255, 0.10);
+  border-color: var(--ws-color-info);
+}
+.ws-app .ws-onboarding .ai-card__intro {
+  color: var(--ws-color-text-muted);
+}

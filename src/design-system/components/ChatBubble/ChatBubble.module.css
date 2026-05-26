@@ -1,0 +1,68 @@
+/* Chat bubble per dark theme.
+   Pattern Figma obiezioni_Chat:
+   - User (destra): bubble slate scuro con bordo sottile
+   - Coach/Buyer (sinistra): testo bianco senza bubble, con prefisso WS
+*/
+.row {
+  display: flex;
+  margin-bottom: var(--ws-space-3);
+  gap: var(--ws-space-2);
+  align-items: flex-start;
+}
+
+.user { justify-content: flex-end; }
+.buyer { justify-content: flex-start; }
+.coach { justify-content: flex-start; }
+
+.bubble {
+  max-width: 82%;
+  padding: var(--ws-space-3) var(--ws-space-4);
+  border-radius: var(--ws-radius-lg);
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body);
+  line-height: var(--ws-line-height-normal);
+  color: var(--ws-color-text);
+}
+
+.user .bubble {
+  background: var(--ws-color-slate-800);
+  border: 1px solid var(--ws-color-border);
+  border-bottom-right-radius: var(--ws-radius-sm);
+}
+
+.buyer .bubble {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--ws-color-border);
+  border-bottom-left-radius: var(--ws-radius-sm);
+}
+
+.coach .bubble {
+  background: transparent;
+  padding-left: 0;
+}
+
+.coachAvatar {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--ws-radius-sm);
+  background: var(--ws-color-brand);
+  color: var(--ws-color-text-on-brand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--ws-font-display);
+  font-size: var(--ws-font-size-caption);
+  font-weight: var(--ws-font-weight-bold);
+  flex-shrink: 0;
+  letter-spacing: 0.04em;
+}
+
+.role {
+  display: block;
+  font-size: var(--ws-font-size-label);
+  font-weight: var(--ws-font-weight-semibold);
+  color: var(--ws-color-text-muted);
+  margin-bottom: var(--ws-space-1);
+  text-transform: uppercase;
+  letter-spacing: var(--ws-letter-spacing-wide);
+}

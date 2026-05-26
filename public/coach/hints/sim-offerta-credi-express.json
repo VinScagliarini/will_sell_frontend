@@ -1,0 +1,10 @@
+{
+  "scenario_id": "sim-offerta-credi-express",
+  "hints": [
+    { "turn": 1, "text": "Marco ha menzionato 'tempi stringono'. È un segnale — ascolta, non saltare al prodotto.", "rule": "Vietato pricing primi 3 turni" },
+    { "turn": 2, "text": "Stai per scoprire il vero bisogno: serve liquidità urgente per opportunità. Approfondisci con una domanda aperta.", "rule": null },
+    { "turn": 3, "text": "Marco ripete 'tempo' — è il driver decisionale. Resta sulla scoperta, non sul prodotto.", "rule": null },
+    { "turn": 4, "text": "Ha menzionato un dato numerico (40% riduzione). È un beneficio già emerso — valorizzalo, non sovrappresentare.", "rule": null },
+    { "turn": 5, "text": "Buyer pronto a chiudere. Proponi un next step concreto e misurabile.", "rule": null }
+  ]
+}

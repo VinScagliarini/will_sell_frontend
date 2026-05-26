@@ -1,0 +1,30 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ws-space-1);
+  padding: 3px 10px;
+  border-radius: var(--ws-radius-full);
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-label);
+  font-weight: var(--ws-font-weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: var(--ws-letter-spacing-wide);
+  color: var(--ws-color-text-on-brand);
+}
+
+.live { background: var(--ws-color-status-live); }
+.partial { background: var(--ws-color-status-partial); color: #5C3A05; }
+.mock { background: var(--ws-color-status-mock); color: #6E2520; }
+.placeholder {
+  background: transparent;
+  color: var(--ws-color-text-muted);
+  border: 1px solid var(--ws-color-border-strong);
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.85;
+}

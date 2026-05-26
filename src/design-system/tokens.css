@@ -1,0 +1,184 @@
+/* Will Sell Design System — Foundation Tokens v2 (rebuild da Figma reale)
+   Estratti via API Figma file ox1n1moYUSgSbWAdwylqCN dai frame:
+   - HOMEPAGE (196:3462) 375×1570, background radial gradient teal→slate
+   - obiezioni_Chat (94:581, 148:544) 375×988/1041, stesso pattern gradient
+   Theme: DARK con accent teal #06CBD2, testo bianco, surface slate variabili.
+   Type: MuseoModerno display, Roboto body.
+*/
+
+:root {
+  /* ============================================================
+     COLOR — Brand (teal Will Sell)
+     ============================================================ */
+  --ws-color-brand:         #06CBD2;       /* teal primary — accent + CTA */
+  --ws-color-brand-bright:  #0A9FA6;       /* teal vivace, stop iniziale gradient HOMEPAGE */
+  --ws-color-brand-deep:    #037579;
+  --ws-color-brand-glow:    rgba(6, 203, 210, 0.35);
+
+  /* ============================================================
+     COLOR — Dark surfaces (background app)
+     ============================================================ */
+  --ws-color-slate-900:     #152831;       /* dark slate, stop finale del radial */
+  --ws-color-slate-800:     #19323D;
+  --ws-color-slate-700:     #1C343F;
+  --ws-color-slate-600:     #243F4D;
+  --ws-color-slate-500:     #3A5564;
+
+  /* Background semantic */
+  --ws-color-bg:            var(--ws-color-slate-900);
+  --ws-color-surface:       rgba(255, 255, 255, 0.04);    /* card su dark */
+  --ws-color-surface-alt:   rgba(255, 255, 255, 0.08);
+  --ws-color-overlay:       rgba(21, 40, 49, 0.85);
+
+  /* Borders */
+  --ws-color-border:        rgba(255, 255, 255, 0.10);
+  --ws-color-border-strong: rgba(255, 255, 255, 0.20);
+  --ws-color-border-light:  #F7F6F3;       /* border chip attivo segmented (Figma fill_5MOGX4) */
+
+  /* Tinte aggiuntive Figma */
+  --ws-color-icon-soft:     #A6F1F3;       /* bg icone WS card title (Figma fill_O1K7RD) */
+  --ws-color-overlay-slate: rgba(21, 40, 49, 0.8);  /* container tab bar segmented (Figma fill_RNOKN0) */
+
+  /* ============================================================
+     COLOR — Text
+     ============================================================ */
+  --ws-color-text:          #FFFFFF;
+  --ws-color-text-muted:    rgba(255, 255, 255, 0.65);
+  --ws-color-text-subtle:   rgba(255, 255, 255, 0.45);
+  --ws-color-text-on-brand: #152831;       /* testo scuro su sfondo teal */
+  --ws-color-text-inverse:  #152831;
+
+  /* ============================================================
+     COLOR — Semantic
+     ============================================================ */
+  --ws-color-success:        #06CBD2;
+  --ws-color-warning:        #FDB84B;
+  --ws-color-danger:         #F2746F;
+  --ws-color-info:           #968CFF;
+
+  /* Card category accents (per i pill tag in alto: Cliente/Offerta/Missione) */
+  --ws-color-cat-cliente:    #F4ABA6;      /* coral rosato — Cliente */
+  --ws-color-cat-offerta:    #FDB84B;      /* giallo — Offerta */
+  --ws-color-cat-missione:   #968CFF;      /* indaco — Missione */
+
+  /* Section badges (status: live/partial/mock/placeholder) — versione dark */
+  --ws-color-status-live:        #06CBD2;
+  --ws-color-status-partial:     #FDB84B;
+  --ws-color-status-mock:        #F2746F;
+  --ws-color-status-placeholder: rgba(255, 255, 255, 0.30);
+
+  /* ============================================================
+     GRADIENT — Backgrounds Figma
+     ============================================================ */
+  /* HOMEPAGE: radial dal basso-centro verso top-right */
+  --ws-gradient-page-home:
+    radial-gradient(120% 110% at 50% 96%, #0A9FA6 0%, #152831 77%);
+
+  /* Chat / obiezioni: radial dal basso-destra */
+  --ws-gradient-page-chat:
+    radial-gradient(120% 100% at 92% 82%, #06CBD2 5%, #152831 77%);
+
+  /* Variante per drawer / modal */
+  --ws-gradient-card-feature:
+    radial-gradient(120% 100% at 30% 100%, rgba(6, 203, 210, 0.25) 0%, transparent 70%);
+
+  /* Gradient blob per le card categoria (effetto Figma cards Cliente/Offerta) */
+  --ws-blob-cliente:
+    radial-gradient(80% 100% at 30% 100%, rgba(244, 171, 166, 0.45) 0%, rgba(244, 171, 166, 0) 65%);
+  --ws-blob-offerta:
+    radial-gradient(90% 110% at 80% 100%, rgba(253, 184, 75, 0.45) 0%, rgba(253, 184, 75, 0) 65%),
+    radial-gradient(70% 90% at 20% 100%, rgba(6, 203, 210, 0.35) 0%, rgba(6, 203, 210, 0) 60%);
+  --ws-blob-missione:
+    radial-gradient(90% 110% at 70% 100%, rgba(150, 140, 255, 0.50) 0%, rgba(150, 140, 255, 0) 65%),
+    radial-gradient(60% 80% at 20% 100%, rgba(6, 203, 210, 0.30) 0%, rgba(6, 203, 210, 0) 60%);
+
+  /* ============================================================
+     TYPE — Font families (confermati da Figma)
+     ============================================================ */
+  --ws-font-display: 'MuseoModerno', system-ui, sans-serif;
+  --ws-font-body:    'Roboto', system-ui, -apple-system, sans-serif;
+  --ws-font-mono:    'JetBrains Mono', ui-monospace, monospace;
+
+  /* TYPE — Sizes (scala Figma osservata: 10/12/14/16/18/20/24/30/32/36/50) */
+  --ws-font-size-display: 50px;
+  --ws-font-size-display-sm: 30px;   /* greeting HOMEPAGE Figma 196:3462 style_5SBGM4 */
+  --ws-font-size-h1: 28px;
+  --ws-font-size-h2: 22px;
+  --ws-font-size-h3: 18px;
+  --ws-font-size-h4: 16px;
+  --ws-font-size-body: 14px;
+  --ws-font-size-body-sm: 13px;
+  --ws-font-size-caption: 12px;
+  --ws-font-size-label: 11px;
+
+  /* TYPE — Weights */
+  --ws-font-weight-regular:  400;
+  --ws-font-weight-medium:   500;
+  --ws-font-weight-semibold: 600;
+  --ws-font-weight-bold:     700;
+
+  /* TYPE — Line heights */
+  --ws-line-height-tight: 1.15;
+  --ws-line-height-normal: 1.4;
+  --ws-line-height-loose: 1.6;
+
+  /* TYPE — Letter spacing */
+  --ws-letter-spacing-display: 0.04em;
+  --ws-letter-spacing-tight: -0.01em;
+  --ws-letter-spacing-normal: 0;
+  --ws-letter-spacing-wide: 0.12em;
+
+  /* ============================================================
+     SPACING — multipli di 4
+     ============================================================ */
+  --ws-space-1: 4px;
+  --ws-space-2: 8px;
+  --ws-space-3: 12px;
+  --ws-space-4: 16px;     /* padding default container Figma */
+  --ws-space-5: 20px;
+  --ws-space-6: 24px;
+  --ws-space-7: 32px;
+  --ws-space-8: 48px;
+
+  /* LAYOUT — heights di chrome del pannello */
+  --ws-topnav-height: 56px;
+
+  /* RADIUS (Figma osservato: 8px sezioni, 16px card grandi, 9999 chip) */
+  --ws-radius-sm: 8px;
+  --ws-radius-md: 12px;
+  --ws-radius-lg: 16px;
+  --ws-radius-xl: 24px;
+  --ws-radius-full: 9999px;
+
+  /* SHADOW — leggera elevation per dark theme */
+  --ws-shadow-0: none;
+  --ws-shadow-1: 0 1px 2px rgba(0, 0, 0, 0.20);
+  --ws-shadow-2: 0 6px 18px rgba(0, 0, 0, 0.30);
+  --ws-shadow-3: 0 16px 40px rgba(0, 0, 0, 0.40);
+  --ws-shadow-glow: 0 0 24px var(--ws-color-brand-glow);
+
+  /* MOTION */
+  --ws-duration-fast: 120ms;
+  --ws-duration-base: 200ms;
+  --ws-duration-slow: 320ms;
+  --ws-easing-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ws-easing-emphasized: cubic-bezier(0.2, 0, 0, 1);
+
+  /* BREAKPOINTS */
+  --ws-bp-mobile: 375px;
+  --ws-bp-tablet: 768px;
+  --ws-bp-desktop: 1024px;
+}
+
+/* ============================================================
+   Reset minimo per Will Sell — applicato SOLO se body ha classe ws-app.
+   Non collide con styles/app.css legacy.
+   ============================================================ */
+.ws-app {
+  font-family: var(--ws-font-body);
+  color: var(--ws-color-text);
+  background: var(--ws-gradient-page-home);
+  min-height: 100vh;
+}
+
+.ws-app * { box-sizing: border-box; }

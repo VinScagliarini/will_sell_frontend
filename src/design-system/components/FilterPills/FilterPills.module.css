@@ -1,0 +1,37 @@
+/* FilterPills — chip filter orizzontali per LIBRERIA (Figma 148:544)
+   Active: bg white text slate. Inactive: bg transparent border teal. */
+.pills {
+  display: flex;
+  align-items: center;
+  gap: var(--ws-space-2);
+  flex-wrap: wrap;
+}
+
+.pill {
+  background: transparent;
+  border: 1px solid var(--ws-color-brand);
+  color: var(--ws-color-brand);
+  padding: 6px 14px;
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body-sm);
+  font-weight: var(--ws-font-weight-regular);
+  border-radius: var(--ws-radius-full);
+  cursor: pointer;
+  transition:
+    background var(--ws-duration-fast) var(--ws-easing-standard),
+    color var(--ws-duration-fast) var(--ws-easing-standard),
+    border-color var(--ws-duration-fast) var(--ws-easing-standard);
+  white-space: nowrap;
+}
+
+.pill:hover {
+  background: rgba(6, 203, 210, 0.1);
+}
+
+.pillActive,
+.pillActive:hover {
+  background: var(--ws-color-text);
+  color: var(--ws-color-text-on-brand);
+  border-color: var(--ws-color-text);
+  font-weight: var(--ws-font-weight-semibold);
+}

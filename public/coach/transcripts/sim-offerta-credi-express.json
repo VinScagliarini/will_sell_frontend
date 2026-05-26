@@ -1,0 +1,49 @@
+{
+  "scenario_id": "sim-offerta-credi-express",
+  "turns": [
+    {
+      "turn": 1,
+      "buyer": "Buongiorno. Sì, ho chiamato perché ho bisogno di capire cosa offrite per il credito. Ho un'occasione immobiliare e i tempi stringono.",
+      "choices": [
+        { "id": "1a", "text": "Mi parli un attimo di questa occasione, così capisco meglio cosa serve. Che tempi ha in mente?", "quality": "good" },
+        { "id": "1b", "text": "Abbiamo CrediExpress, è il nostro prodotto più veloce. Erogazione in 48 ore.", "quality": "weak" },
+        { "id": "1c", "text": "Di quanto stiamo parlando? Per importi sopra i 50K abbiamo soluzioni dedicate.", "quality": "medium" }
+      ]
+    },
+    {
+      "turn": 2,
+      "buyer": "Si tratta di un magazzino vicino al porto, mi servono 80mila entro fine mese o lo perdo.",
+      "choices": [
+        { "id": "2a", "text": "80K entro fine mese. Mi aiuti a capire: è il primo acquisto immobiliare per la sua attività, o ha già esperienza?", "quality": "good" },
+        { "id": "2b", "text": "Perfetto, con CrediExpress lo eroghiamo in 48 ore. Tasso fisso, nessuna sorpresa.", "quality": "weak" },
+        { "id": "2c", "text": "Capisco. Quali sono i suoi piani per quel magazzino?", "quality": "medium" }
+      ]
+    },
+    {
+      "turn": 3,
+      "buyer": "Ho già un altro magazzino, lo uso per stoccaggio. Questo è in posizione migliore per i carichi. Ma il tempo è davvero la cosa più importante adesso.",
+      "choices": [
+        { "id": "3a", "text": "Capisco. Mi dice che la posizione è strategica — cosa rende questa specifica posizione un'occasione?", "quality": "good" },
+        { "id": "3b", "text": "Allora CrediExpress è perfetto: 48 ore, tasso 4.2%. Procediamo?", "quality": "weak" },
+        { "id": "3c", "text": "Quindi un trasloco operativo. Quanti carichi al giorno gestite?", "quality": "medium" }
+      ]
+    },
+    {
+      "turn": 4,
+      "buyer": "È sulla via principale del porto, vicino alle banchine. Ridurrei i tempi di movimentazione del 40%. Il proprietario vuole chiudere entro 15 giorni o passa al prossimo.",
+      "choices": [
+        { "id": "4a", "text": "Riduzione 40% sui tempi è un ROI molto chiaro. Le rate non sono un tema, dunque?", "quality": "good" },
+        { "id": "4b", "text": "Procediamo. Vengo domani per la firma di CrediExpress.", "quality": "weak" }
+      ]
+    },
+    {
+      "turn": 5,
+      "buyer": "Le rate non sono un problema, il margine c'è. Mi preoccupa più la velocità: ci riusciamo o no?",
+      "choices": [
+        { "id": "5a", "text": "Domani pomeriggio le porto un'analisi con due opzioni di credito, scelte sulla base di ciò che mi ha raccontato. Le va alle 17 in filiale?", "quality": "good" },
+        { "id": "5b", "text": "Con CrediExpress sì, 48 ore garantite. Quando vuole iniziare?", "quality": "weak" }
+      ]
+    },
+    { "turn": 6, "buyer": "Ok va bene, domani alle 17. Grazie.", "choices": [], "natural_close": true }
+  ]
+}

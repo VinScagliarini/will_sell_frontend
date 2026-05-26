@@ -1,0 +1,68 @@
+{
+  "scenarios": [
+    {
+      "id": "sim-offerta-credi-express",
+      "type": "offerta",
+      "category_label": "Offerta",
+      "title": "Crociera Mediterraneo Orientale",
+      "subtitle": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "selling_circle_focus": ["discovery", "presentation"],
+      "estimated_duration_min": 10,
+      "buyer": {
+        "name": "Marco Bianchi",
+        "role": "Titolare PMI, 52 anni",
+        "context": "Cliente storico Logotel da 8 anni. Conto Business Premium. Ha chiamato la filiale per opportunità immobiliare."
+      },
+      "objective": "Far emergere il bisogno reale prima di proporre l'offerta CrediExpress.",
+      "rules_of_the_game": [
+        "Massimo 8 turni",
+        "Vietato citare il pricing nei primi 3 turni",
+        "Almeno 3 domande aperte"
+      ]
+    },
+    {
+      "id": "sim-cliente-coppia-bambini",
+      "type": "cliente",
+      "category_label": "Cliente",
+      "title": "Coppia con due bambini",
+      "subtitle": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "selling_circle_focus": ["approach", "discovery"],
+      "estimated_duration_min": 12,
+      "buyer": {
+        "name": "Famiglia Rossi",
+        "role": "Coppia 35-40 anni, 2 figli (4 e 7 anni)",
+        "context": "Prima vacanza famiglia all'estero. Budget medio-alto, decisione condivisa, prudenza."
+      },
+      "objective": "Identifica il bisogno prioritario e proponi UNA offerta giusta.",
+      "rules_of_the_game": [
+        "Massimo 10 turni",
+        "Devi proporre 1 sola offerta finale",
+        "Vietato pressare con scadenze artificiali"
+      ]
+    },
+    {
+      "id": "sim-missione-discovery",
+      "type": "missione",
+      "category_label": "Missione",
+      "title": "Titolo della fase",
+      "subtitle": "Sfida Discovery sotto pressione di tempo.",
+      "selling_circle_focus": ["discovery"],
+      "estimated_duration_min": 8,
+      "level": "intermediate",
+      "level_label": "Liv 2/3",
+      "next_level_label": "Liv 3/3 challenge",
+      "mission_chips": ["Crociera", "Coppia", "Obiezioni"],
+      "buyer": {
+        "name": "Elena Russo",
+        "role": "Responsabile acquisti, PMI",
+        "context": "Ha 15 minuti tra una riunione e l'altra. Cauta. Il suo capo le ha detto di 'sentire questa banca, ma non promettere niente'."
+      },
+      "objective": "Discovery efficace: emerge il bisogno reale entro 6 turni.",
+      "rules_of_the_game": [
+        "Massimo 6 turni",
+        "Almeno 4 domande aperte",
+        "Vietato pitch del prodotto"
+      ]
+    }
+  ]
+}

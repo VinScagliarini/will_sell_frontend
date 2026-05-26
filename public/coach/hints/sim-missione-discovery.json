@@ -1,0 +1,10 @@
+{
+  "scenario_id": "sim-missione-discovery",
+  "hints": [
+    { "turn": 1, "text": "Buyer cauta + 15 minuti = NON pitch. Riformula la sua disponibilità in domanda aperta.", "rule": "Vietato pitch del prodotto" },
+    { "turn": 2, "text": "Lei stessa ha detto che non sa cosa fate. Ottimo — significa che puoi prendere tempo per scoprire i suoi problemi senza vendere.", "rule": null },
+    { "turn": 3, "text": "Sta esponendo un problema concreto (contratti scaduti). Non c'è ancora chiaro pattern. Approfondisci.", "rule": null },
+    { "turn": 4, "text": "Pattern emerso: 'sempre di corsa, lascia andare'. Questo è il bisogno reale, non i fornitori.", "rule": null },
+    { "turn": 5, "text": "Buyer si sta auto-diagnosticando. Una domanda implicativa adesso vale 100 pitch.", "rule": null }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "scenario_id": "sim-missione-discovery",
+  "approach_score": 80,
+  "discovery_score": 85,
+  "presentation_score": 72,
+  "objections_score": 78,
+  "closing_score": 76,
+  "overall_score": 78,
+  "delta_vs_previous": 12,
+  "coaching_tips": [
+    { "dimension": "discovery", "tip": "Dopo una domanda implicativa potente, aspetta un turno senza concludere tu", "principle": "Silenzio operativo" }
+  ],
+  "brand_alignment": {
+    "tone_match": 85, "value_proposition": 70, "donts_compliance": 100, "emotional": 78, "price_positioning": 0
+  },
+  "mission_completed": true,
+  "level_unlocked": "advanced"
+}

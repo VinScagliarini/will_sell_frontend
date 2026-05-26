@@ -1,0 +1,31 @@
+.row { display: flex; align-items: center; gap: var(--ws-space-3); }
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--ws-radius-sm);
+  background: var(--ws-color-brand);
+  color: var(--ws-color-text-on-brand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--ws-font-display);
+  font-size: 14px;
+  font-weight: var(--ws-font-weight-bold);
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+}
+.info { display: flex; flex-direction: column; gap: 2px; }
+.role {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-label);
+  color: var(--ws-color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: var(--ws-letter-spacing-wide);
+  font-weight: var(--ws-font-weight-semibold);
+}
+.name {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body);
+  color: var(--ws-color-text);
+  font-weight: var(--ws-font-weight-semibold);
+}

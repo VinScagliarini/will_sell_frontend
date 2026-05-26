@@ -1,0 +1,69 @@
+/* Card "Parti con la tua sessione quotidiana" — Figma HOMEPAGE.
+   Icon WS teal + title + ProgressBar + arrow. */
+.card {
+  background: var(--ws-color-slate-800);
+  border: 1px solid var(--ws-color-border);
+  border-radius: var(--ws-radius-lg);
+  padding: var(--ws-space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-4);
+  color: var(--ws-color-text);
+  cursor: pointer;
+  transition: border-color var(--ws-duration-base) var(--ws-easing-standard),
+              transform var(--ws-duration-base) var(--ws-easing-standard);
+}
+.card:hover { border-color: var(--ws-color-brand); }
+.card:active { transform: scale(0.99); }
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ws-space-3);
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: var(--ws-space-3);
+  flex: 1;
+}
+
+.icon {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--ws-radius-sm);
+  background: var(--ws-color-brand);
+  color: var(--ws-color-text-on-brand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--ws-font-display);
+  font-size: 13px;
+  font-weight: var(--ws-font-weight-bold);
+  flex-shrink: 0;
+  letter-spacing: 0.04em;
+}
+
+.title {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body);
+  font-weight: var(--ws-font-weight-semibold);
+  color: var(--ws-color-text);
+  line-height: var(--ws-line-height-tight);
+  margin: 0;
+}
+
+.arrow {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--ws-color-text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  flex-shrink: 0;
+}

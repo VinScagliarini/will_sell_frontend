@@ -1,0 +1,21 @@
+/* Pill tag categoria (Cliente / Offerta / Missione) — Figma pattern alto-sx card.
+   Background semi-trasparente bianco con border, testo bianco. */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: var(--ws-radius-sm);
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-caption);
+  font-weight: var(--ws-font-weight-semibold);
+  color: var(--ws-color-text);
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.20);
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.cliente { border-color: var(--ws-color-cat-cliente); color: var(--ws-color-cat-cliente); }
+.offerta { border-color: var(--ws-color-cat-offerta); color: var(--ws-color-cat-offerta); }
+.missione { border-color: var(--ws-color-cat-missione); color: var(--ws-color-cat-missione); }
+.neutral { }

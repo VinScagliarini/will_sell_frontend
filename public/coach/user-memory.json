@@ -1,0 +1,14 @@
+{
+  "user": { "id": "user-maria", "name": "Maria", "sector": "Travel/Hospitality", "experience_years": 5 },
+  "selling_circle_scores": { "approach": 72, "discovery": 58, "presentation": 64, "objections": 60, "closing": 62 },
+  "overall_score": 78,
+  "last_session_delta": 6,
+  "weakest_dimension": "discovery",
+  "coach_today_recommendation": "Oggi lavora sulla Discovery — è la tua fase più debole (58/100).",
+  "last_sessions": [
+    { "scenario_id": "sim-offerta-credi-express", "title": "Crociera Mediterraneo Orientale", "type": "offerta", "description": "Offerta crociera 7 giorni mediterraneo orientale, partenze estive.", "last_played_at": "23/05/26", "completion_pct": 60 },
+    { "scenario_id": "sim-cliente-coppia-bambini", "title": "Coppia con due bambini", "type": "cliente", "description": "Famiglia con figli piccoli in cerca di vacanza estiva.", "last_played_at": "21/05/26", "completion_pct": 35 },
+    { "scenario_id": "sim-missione-discovery", "title": "Missione Discovery", "type": "missione", "description": "Esercizio di scoperta del bisogno cliente con focus sulle domande aperte.", "last_played_at": "18/05/26", "completion_pct": 85 }
+  ],
+  "missions_completed_by_level": { "base": 7, "intermediate": 3, "advanced": 0 }
+}

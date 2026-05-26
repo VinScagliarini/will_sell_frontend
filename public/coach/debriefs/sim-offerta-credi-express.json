@@ -1,0 +1,9 @@
+{
+  "scenario_id": "sim-offerta-credi-express",
+  "coach_feedback_narrative": "Discovery a 72/100 — buon progresso rispetto al tuo 58 medio. Hai colto il segnale 'tempo' al turno 3, quel «mi può raccontare cosa rende questa posizione un'occasione» ha aperto il dialogo e ti ha portato il dato del 40% riduzione tempi — un gancio enorme per la presentation.\n\nDue cose da rivedere. Primo: al turno 4 hai chiesto «le rate non sono un tema» — è una buona implicativa ma è arrivata tardi, dopo che Marco aveva già detto due volte 'tempo'. Riformulare prima ti avrebbe lasciato margine per la presentation. Secondo: hai chiuso con una proposta concreta (appuntamento domani 17:00), ottimo. Ma non hai mai esplicitato quali due opzioni stai pensando di portargli — Marco potrebbe arrivare con aspettative diverse.\n\nPer la prossima volta: in scenari urgenza-driven, anticipa l'impatto economico al secondo turno utile, e a fine sessione esplicita quali 2-3 opzioni porti al meeting. Misurabile: turno di prima 'impegnarsi su X' < 4.",
+  "highlight_moments": [
+    { "turn": 3, "type": "positive", "reason": "Domanda aperta che valorizza il segnale del cliente" },
+    { "turn": 4, "type": "negative", "reason": "Domanda implicativa arrivata in ritardo" },
+    { "turn": 5, "type": "positive", "reason": "Closing con next step concreto e misurabile" }
+  ]
+}

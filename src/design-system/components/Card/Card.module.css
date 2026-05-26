@@ -1,0 +1,52 @@
+/* Card su dark theme. Background semi-trasparente + border sottile.
+   Pattern Figma: card scure dentro pagina con radial gradient teal→slate. */
+.card {
+  background: var(--ws-color-surface);
+  border: 1px solid var(--ws-color-border);
+  border-radius: var(--ws-radius-lg);
+  padding: var(--ws-space-4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: border-color var(--ws-duration-base) var(--ws-easing-standard),
+              background var(--ws-duration-base) var(--ws-easing-standard),
+              transform var(--ws-duration-base) var(--ws-easing-standard);
+  color: var(--ws-color-text);
+  position: relative;
+  overflow: hidden;
+}
+
+.default {}
+
+.elevated {
+  background: var(--ws-color-surface-alt);
+  box-shadow: var(--ws-shadow-2);
+  border-color: transparent;
+}
+
+.interactive {
+  cursor: pointer;
+}
+.interactive:hover {
+  border-color: var(--ws-color-brand);
+  background: var(--ws-color-surface-alt);
+}
+.interactive:active {
+  transform: scale(0.99);
+}
+
+.title {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-h4);
+  font-weight: var(--ws-font-weight-semibold);
+  margin: 0 0 var(--ws-space-2) 0;
+  color: var(--ws-color-text);
+  line-height: var(--ws-line-height-tight);
+}
+
+.description {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body-sm);
+  color: var(--ws-color-text-muted);
+  margin: 0;
+  line-height: var(--ws-line-height-normal);
+}

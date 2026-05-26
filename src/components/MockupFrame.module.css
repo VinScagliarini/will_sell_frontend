@@ -1,0 +1,40 @@
+.frame {
+  border: 1px solid var(--ws-color-border);
+  border-radius: var(--ws-radius-lg);
+  background: var(--ws-color-surface);
+  overflow: hidden;
+}
+
+.barTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--ws-space-2) var(--ws-space-4);
+  background: var(--ws-color-surface-alt);
+  border-bottom: 1px solid var(--ws-color-border);
+}
+
+.breadcrumb {
+  font-family: var(--ws-font-mono);
+  font-size: var(--ws-font-size-caption);
+  color: var(--ws-color-text-muted);
+}
+
+.statusBadge {
+  font-family: var(--ws-font-mono);
+  font-size: var(--ws-font-size-label);
+  text-transform: uppercase;
+  letter-spacing: var(--ws-letter-spacing-wide);
+  padding: 2px 8px;
+  border-radius: var(--ws-radius-full);
+  background: var(--ws-color-surface);
+  border: 1px solid var(--ws-color-border);
+}
+
+.status_live { color: var(--ws-color-status-live); border-color: var(--ws-color-status-live); }
+.status_partial { color: var(--ws-color-status-partial); border-color: var(--ws-color-status-partial); }
+.status_soon { color: var(--ws-color-text-subtle); }
+
+.body {
+  background: var(--ws-color-bg);
+}

@@ -1,0 +1,17 @@
+{
+  "scenario_id": "sim-offerta-credi-express",
+  "approach_score": 78,
+  "discovery_score": 72,
+  "presentation_score": 64,
+  "objections_score": 60,
+  "closing_score": 70,
+  "overall_score": 69,
+  "delta_vs_previous": 5,
+  "coaching_tips": [
+    { "dimension": "presentation", "tip": "Esplicita quali opzioni porti al meeting, non lasciare attese ambigue", "principle": "CVB framework" },
+    { "dimension": "discovery", "tip": "Anticipa la domanda di impatto economico entro il turno 3", "principle": "Question taxonomy implicativa" }
+  ],
+  "brand_alignment": {
+    "tone_match": 80, "value_proposition": 68, "donts_compliance": 95, "emotional": 72, "price_positioning": 65
+  }
+}

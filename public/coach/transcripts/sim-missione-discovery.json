@@ -1,0 +1,46 @@
+{
+  "scenario_id": "sim-missione-discovery",
+  "turns": [
+    {
+      "turn": 1,
+      "buyer": "Allora, dimmi. Ho 15 minuti, sono di passaggio tra una riunione e l'altra. Sentiamo cosa avete.",
+      "choices": [
+        { "id": "1a", "text": "Prima di propormi, lasci che ascolti: cosa l'ha portata a darmi questi 15 minuti oggi?", "quality": "good" },
+        { "id": "1b", "text": "Le mostro velocemente le 3 cose più importanti dei nostri servizi.", "quality": "weak" }
+      ]
+    },
+    {
+      "turn": 2,
+      "buyer": "Il mio capo mi ha detto di sentirvi, ma onestamente non so neanche bene cosa fate. E ho dei contratti scaduti da 3 mesi.",
+      "choices": [
+        { "id": "2a", "text": "Contratti scaduti da 3 mesi — questo è il problema che preme. Vuole raccontarmi quali contratti, su che servizi?", "quality": "good" },
+        { "id": "2b", "text": "Capisco il contesto. Le faccio una rapida panoramica.", "quality": "weak" }
+      ]
+    },
+    {
+      "turn": 3,
+      "buyer": "Sono fornitori di logistica. Il rinnovo è bloccato perché non ho tempo di valutare alternative. Voi cosa fate?",
+      "choices": [
+        { "id": "3a", "text": "Prima di rispondere — questa cosa del non aver tempo è un problema solo per i fornitori di logistica o si presenta anche per altre categorie?", "quality": "good" },
+        { "id": "3b", "text": "Noi possiamo gestire processi di valutazione fornitori al posto suo.", "quality": "medium" }
+      ]
+    },
+    {
+      "turn": 4,
+      "buyer": "In effetti si presenta per quasi tutto. Sono sempre di corsa, e quando non c'è una scadenza acuta lascio andare.",
+      "choices": [
+        { "id": "4a", "text": "Quindi il vero problema non sono i fornitori di logistica, è il sistema con cui gestisce le scelte d'acquisto. Cosa succede quando lascia andare?", "quality": "good" },
+        { "id": "4b", "text": "Per questo serve un partner che le tolga queste decisioni di mano.", "quality": "weak" }
+      ]
+    },
+    {
+      "turn": 5,
+      "buyer": "Succede che mi ritrovo a rinnovare a tariffe vecchie, o peggio con servizi che non servono più. So che perdo soldi ma...",
+      "choices": [
+        { "id": "5a", "text": "Lei sa che perde soldi. È un dato che il suo capo conosce?", "quality": "good" },
+        { "id": "5b", "text": "Posso aiutarla a non perdere più soldi. Le mando una proposta?", "quality": "weak" }
+      ]
+    },
+    { "turn": 6, "buyer": "Buona domanda. Forse no. Ok hai 5 minuti, dimmi cosa vorresti propormi.", "choices": [], "natural_close": true, "mission_success": true }
+  ]
+}

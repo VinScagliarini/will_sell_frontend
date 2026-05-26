@@ -1,0 +1,35 @@
+/* ================================================================
+   WILLSELL · brand override
+   Fonte: github.com/VinScagliarini/DS-AIplus · /styles/brands/willsell.css
+   ================================================================ */
+:root[data-brand="willsell"], .brand-willsell {
+  --brand-name:           "WILLSELL";
+  --brand-bg-start:       #F7F6F3;
+  --brand-bg-end:         #A6F1F3;
+  --brand-soft:           #A6F1F3;
+  --brand:                #06CBD2;
+  --brand-deep:           #037579;
+  --brand-ink:            #152831;
+  --brand-ink-deep:       #181818;
+  --brand-glow:           rgba(6, 203, 210, 0.35);
+  --brand-gradient-badge: linear-gradient(135deg, #F7F6F3 0%, #A6F1F3 100%);
+  --brand-gradient-hero:  linear-gradient(160deg, #F7F6F3 0%, #A6F1F3 55%, #06CBD2 100%);
+  --brand-gradient-ink-card: linear-gradient(180deg, #152831 0%, #181818 100%);
+
+  /* App-level semantic mappings (extend the brand) */
+  --app-bg:              #F7F6F3;
+  --app-surface:         #FFFFFF;
+  --app-border:          #E5E1DC;
+  --app-border-soft:     #EFEBE5;
+  --app-text:            #152831;
+  --app-text-muted:      #6B5B7A;
+  --app-text-subtle:     #9B91A7;
+  --app-success:         #06CBD2;
+  --app-success-soft:    #A6F1F3;
+  --app-warning:         #FDB84B;
+  --app-warning-soft:    #FAD08E;
+  --app-danger:          #F2746F;
+  --app-danger-soft:     #F4ABA6;
+  --app-ai-accent:       #968CFF;
+  --app-ai-accent-soft:  #BFB8FA;
+}

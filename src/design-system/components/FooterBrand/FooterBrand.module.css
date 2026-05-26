@@ -1,0 +1,20 @@
+/* FooterBrand — "WILLSELL" gigante decorativo (Figma HOMEPAGE bottom) */
+.footer {
+  width: 100%;
+  text-align: center;
+  padding: var(--ws-space-8) var(--ws-space-4) var(--ws-space-4);
+  line-height: 0.9;
+  overflow: hidden;
+  user-select: none;
+}
+
+.text {
+  font-family: var(--ws-font-display);
+  font-weight: var(--ws-font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: var(--ws-letter-spacing-display);
+  color: var(--ws-color-text);
+  font-size: clamp(56px, 18vw, 160px);
+  line-height: 0.85;
+  display: inline-block;
+}

@@ -1,0 +1,81 @@
+/* Tabs stile Figma "Filtra per" — chip pill orizzontali, attivo invertito */
+.tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ws-space-2);
+  padding: 4px;
+  background: var(--ws-color-surface);
+  border: 1px solid var(--ws-color-border);
+  border-radius: var(--ws-radius-full);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.tab {
+  background: transparent;
+  border: none;
+  padding: 6px 16px;
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body-sm);
+  color: var(--ws-color-text-muted);
+  cursor: pointer;
+  border-radius: var(--ws-radius-full);
+  transition: color var(--ws-duration-fast) var(--ws-easing-standard),
+              background var(--ws-duration-fast) var(--ws-easing-standard);
+  white-space: nowrap;
+}
+
+.tab:hover { color: var(--ws-color-text); }
+
+.tabActive {
+  color: var(--ws-color-text-on-brand);
+  background: var(--ws-color-text);
+  font-weight: var(--ws-font-weight-semibold);
+}
+.tabActive:hover { color: var(--ws-color-text-on-brand); background: var(--ws-color-text); }
+
+/* ============================================================
+   Variant "segmented" — Figma Frame 89 (HOMEPAGE 196:3693)
+   container: bg overlay slate, radius 8, padding 8, chips "incassati" in alto
+   ============================================================ */
+.tabsSegmented {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 10px;
+  padding: 8px;
+  background: var(--ws-color-overlay-slate);
+  border: none;
+  border-radius: var(--ws-radius-sm);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.tabSegmented {
+  flex: 1 1 0;
+  padding: 8px;
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-caption);
+  font-weight: var(--ws-font-weight-regular);
+  color: var(--ws-color-text);
+  background: var(--ws-color-slate-800);
+  border: 0.5px solid transparent;
+  border-radius: 4px 4px 0 0;
+  cursor: pointer;
+  transition: background var(--ws-duration-fast) var(--ws-easing-standard),
+              color var(--ws-duration-fast) var(--ws-easing-standard);
+  white-space: nowrap;
+}
+
+.tabSegmented:hover {
+  background: var(--ws-color-slate-700);
+}
+
+.tabSegmentedActive,
+.tabSegmentedActive:hover {
+  background: var(--ws-color-text);
+  color: var(--ws-color-text-on-brand);
+  border-color: var(--ws-color-border-light);
+}

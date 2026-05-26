@@ -1,0 +1,58 @@
+/* BriefCard — pattern "regole del gioco" da spec §1.8 */
+.card {
+  background: var(--ws-color-slate-800);
+  border: 1px solid var(--ws-color-border);
+  border-radius: var(--ws-radius-lg);
+  padding: var(--ws-space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-4);
+  color: var(--ws-color-text);
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-1);
+}
+
+.label {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-label);
+  text-transform: uppercase;
+  letter-spacing: var(--ws-letter-spacing-wide);
+  color: var(--ws-color-text-muted);
+  font-weight: var(--ws-font-weight-bold);
+}
+
+.value {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body);
+  color: var(--ws-color-text);
+  margin: 0;
+  line-height: var(--ws-line-height-normal);
+}
+
+.rules {
+  margin: 0;
+  padding-left: var(--ws-space-4);
+  list-style: none;
+}
+
+.rules li {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body-sm);
+  color: var(--ws-color-text);
+  margin-bottom: var(--ws-space-1);
+  position: relative;
+  padding-left: var(--ws-space-3);
+  line-height: var(--ws-line-height-normal);
+}
+
+.rules li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--ws-color-brand);
+  font-weight: bold;
+}

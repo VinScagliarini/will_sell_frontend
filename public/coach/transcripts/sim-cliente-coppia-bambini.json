@@ -1,0 +1,47 @@
+{
+  "scenario_id": "sim-cliente-coppia-bambini",
+  "turns": [
+    {
+      "turn": 1,
+      "buyer": "Buongiorno, stavamo guardando le vostre proposte per le vacanze estive. Abbiamo due bambini piccoli, è la prima volta che andiamo all'estero come famiglia.",
+      "choices": [
+        { "id": "1a", "text": "Benvenuti! Mi racconta un po' di voi — che tipo di vacanza state immaginando per i bambini?", "quality": "good" },
+        { "id": "1b", "text": "Abbiamo la crociera Mediterraneo Orientale, perfetta per famiglie. Tutto incluso, animatori per i bambini.", "quality": "weak" }
+      ]
+    },
+    {
+      "turn": 2,
+      "buyer": "Vorremmo qualcosa di sicuro, dove i bambini si divertano ma anche dove noi possiamo rilassarci un po'. Mai presi un aereo con loro.",
+      "choices": [
+        { "id": "2a", "text": "Sicurezza e una pausa per voi. Senza aereo, dunque. Quanti giorni avete pensato?", "quality": "good" },
+        { "id": "2b", "text": "Una crociera è la soluzione: tutto in un posto, niente aereo, mini-club.", "quality": "medium" },
+        { "id": "2c", "text": "Vi piacerebbe il Mediterraneo Orientale o preferite mete più vicine?", "quality": "weak" }
+      ]
+    },
+    {
+      "turn": 3,
+      "buyer": "Una settimana o dieci giorni. Il budget non è infinito però.",
+      "choices": [
+        { "id": "3a", "text": "Capisco. Per voi qual è la cosa MENO disposti a rinunciare in questa vacanza?", "quality": "good" },
+        { "id": "3b", "text": "Possiamo restare sotto i 5000 euro per 4 persone con la formula crociera.", "quality": "weak" }
+      ]
+    },
+    {
+      "turn": 4,
+      "buyer": "Direi la tranquillità nostra. Se i bambini sono contenti ma noi siamo sempre dietro a inseguirli, non è vacanza.",
+      "choices": [
+        { "id": "4a", "text": "Allora abbiamo un'opzione precisa per voi: la crociera Mediterraneo Orientale ha mini-club e nido sicuri, certificati. Voi potete davvero staccare.", "quality": "good" },
+        { "id": "4b", "text": "Ottimo. Vi posso preparare un preventivo crociera Mediterraneo Orientale 7 notti, 5500€ tutto incluso?", "quality": "medium" }
+      ]
+    },
+    {
+      "turn": 5,
+      "buyer": "Sembra interessante. Possiamo pensarci e farvi sapere?",
+      "choices": [
+        { "id": "5a", "text": "Certo. Vi mando il dettaglio via mail entro stasera. Quando potete darmi un riscontro? Mercoledì va bene?", "quality": "good" },
+        { "id": "5b", "text": "Va bene, fatemi sapere.", "quality": "weak" }
+      ]
+    },
+    { "turn": 6, "buyer": "Va bene per mercoledì. Grazie del tempo.", "choices": [], "natural_close": true }
+  ]
+}

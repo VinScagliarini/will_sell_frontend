@@ -1,0 +1,37 @@
+/* CoachConfrontCard Figma HOMEPAGE — "Confrontati con il tuo coach" + ChatInput. */
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-3);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: var(--ws-space-3);
+}
+
+.icon {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--ws-radius-sm);
+  background: var(--ws-color-brand);
+  color: var(--ws-color-text-on-brand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--ws-font-display);
+  font-size: 13px;
+  font-weight: var(--ws-font-weight-bold);
+  flex-shrink: 0;
+  letter-spacing: 0.04em;
+}
+
+.title {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body);
+  font-weight: var(--ws-font-weight-semibold);
+  color: var(--ws-color-text);
+  margin: 0;
+  line-height: var(--ws-line-height-tight);
+}

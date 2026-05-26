@@ -1,0 +1,9 @@
+{
+  "scenario_id": "sim-cliente-coppia-bambini",
+  "coach_feedback_narrative": "Hai chiuso il flusso bene. Discovery 70/100, Presentation 72. Il punto di forza chiaro: al turno 3 hai usato una domanda eccellente «Per voi qual è la cosa MENO disposti a rinunciare?» — è una domanda di valore non scontata, ha portato Marco a esprimere quello che davvero gli importava (la tranquillità loro).\n\nQuello che non ha funzionato: al turno 1 e 2 sei stato lineare, troppo da consulente — la coppia voleva sentirsi accolta, non interrogata. Hai ascoltato bene ma non hai mai validato quello che dicevano («sembra una vacanza importante per voi», «capisco l'ansia del primo volo coi bambini»). Senza validazione emotiva, le tue domande sembrano un'intervista.\n\nClosing 68: il follow-up mercoledì è ottimo. Ma il prezzo non è mai stato pronunciato — non sai se 5500€ è dentro o fuori la loro testa. Per la prossima volta: aggiungi 1 frase di validazione emotiva ogni 2 domande, e a fine sessione esplicita range di costo.",
+  "highlight_moments": [
+    { "turn": 3, "type": "positive", "reason": "Domanda di valore non scontata che ha portato il bisogno reale" },
+    { "turn": 4, "type": "positive", "reason": "Proposta basata su quello che hanno detto, non sul listino" },
+    { "turn": 5, "type": "negative", "reason": "Validazione emotiva mancante prima del follow-up" }
+  ]
+}

@@ -1,0 +1,29 @@
+/* HintBar — side hint dentro chat. Pill outline coordinata. */
+.hint {
+  background: rgba(150, 140, 255, 0.10);
+  border-left: 3px solid var(--ws-color-info);
+  border-radius: var(--ws-radius-md);
+  padding: var(--ws-space-3) var(--ws-space-4);
+  margin: var(--ws-space-3) 0;
+  color: var(--ws-color-text);
+}
+.label {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-label);
+  font-weight: var(--ws-font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: var(--ws-letter-spacing-wide);
+  color: var(--ws-color-info);
+  margin-bottom: var(--ws-space-1);
+  display: flex;
+  align-items: center;
+  gap: var(--ws-space-1);
+}
+.text { font-family: var(--ws-font-body); font-size: var(--ws-font-size-body-sm); margin: 0; line-height: var(--ws-line-height-normal); }
+.rule {
+  font-size: var(--ws-font-size-caption);
+  color: var(--ws-color-text-muted);
+  margin-top: var(--ws-space-2);
+  padding-top: var(--ws-space-2);
+  border-top: 1px dashed var(--ws-color-border);
+}

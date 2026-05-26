@@ -1,0 +1,11 @@
+{
+  "scenario_id": "sim-missione-discovery",
+  "coach_feedback_narrative": "Missione superata: hai portato Elena dal «non so neanche cosa fate» al «dimmi cosa vorresti propormi» — in 5 turni. Discovery 85/100. Questo è un risultato forte: hai costruito autorità senza vendere.\n\nIl turno 5 è memorabile: «Lei sa che perde soldi. È un dato che il suo capo conosce?» Quella domanda è una implicativa che ribalta la cornice — Elena ha smesso di gestire il discorso, è entrata in modalità riflessiva. È esattamente il tipo di mossa che WILL SELL chiama 'cambio di livello': sei passato dal piano operativo (fornitori) a quello strategico (sistema decisionale + accountability).\n\nDa migliorare: al turno 3 hai fatto una domanda perfetta ma poi al turno 4 hai chiuso troppo presto sull'analisi («il vero problema è il sistema decisionale»). Avresti potuto lasciare Elena a confermare con le SUE parole — la mossa è arrivata da te, non da lei. Per la prossima volta: dopo una domanda così potente, aspetta 1 turno in più senza concludere tu.",
+  "highlight_moments": [
+    { "turn": 1, "type": "positive", "reason": "Hai rifiutato il pitch quando lei lo chiedeva — disciplina rara" },
+    { "turn": 5, "type": "positive", "reason": "Domanda implicativa che ribalta la cornice ('è un dato che il suo capo conosce?')" },
+    { "turn": 4, "type": "negative", "reason": "Hai chiuso tu l'analisi, doveva farla lei" }
+  ],
+  "mission_completed": true,
+  "next_level_unlocked": true
+}

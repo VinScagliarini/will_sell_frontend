@@ -1,0 +1,104 @@
+/* ResumeCard — Figma 196:3524
+   Card scenario con gradient blob in basso-destra + data + progress bar */
+.card {
+  position: relative;
+  background: var(--ws-color-slate-800);
+  border-radius: var(--ws-radius-md);
+  padding: var(--ws-space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-3);
+  cursor: pointer;
+  transition: transform var(--ws-duration-fast) var(--ws-easing-standard),
+              box-shadow var(--ws-duration-fast) var(--ws-easing-standard);
+  overflow: hidden;
+  min-width: 280px;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.65;
+  z-index: 0;
+}
+
+.card.offerta::before {
+  background: radial-gradient(80% 80% at 90% 100%, rgba(253, 184, 75, 0.55) 0%, rgba(253, 184, 75, 0) 60%);
+}
+.card.cliente::before {
+  background: radial-gradient(80% 80% at 90% 100%, rgba(244, 171, 166, 0.55) 0%, rgba(244, 171, 166, 0) 60%);
+}
+.card.missione::before {
+  background: radial-gradient(80% 80% at 90% 100%, rgba(150, 140, 255, 0.55) 0%, rgba(150, 140, 255, 0) 60%);
+}
+
+.card:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--ws-shadow-2);
+}
+
+.card > * { position: relative; z-index: 1; }
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.arrow {
+  color: var(--ws-color-text);
+  font-size: var(--ws-font-size-h3);
+  line-height: 1;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-1);
+}
+
+.title {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-h3);
+  font-weight: var(--ws-font-weight-bold);
+  color: var(--ws-color-text);
+  margin: 0;
+  line-height: var(--ws-line-height-tight);
+}
+
+.description {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body-sm);
+  color: var(--ws-color-text-muted);
+  margin: 0;
+  line-height: var(--ws-line-height-normal);
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-2);
+}
+
+.lastPlayed {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-caption);
+  color: var(--ws-color-text-muted);
+}
+
+.progressTrack {
+  width: 100%;
+  height: 6px;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: var(--ws-radius-full);
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: var(--ws-color-text);
+  border-radius: var(--ws-radius-full);
+  transition: width var(--ws-duration-base) var(--ws-easing-standard);
+}

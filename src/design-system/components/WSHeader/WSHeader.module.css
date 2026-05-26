@@ -1,0 +1,73 @@
+/* WSHeader — Figma 196:3463 (HOMEPAGE 196:3462)
+   Layout row, padding 16px, transparent bg (eredita gradient pagina) */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--ws-space-4);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.logo {
+  font-family: var(--ws-font-display);
+  font-size: 20px;
+  font-weight: var(--ws-font-weight-bold);
+  color: var(--ws-color-text);
+  letter-spacing: var(--ws-letter-spacing-display);
+  user-select: none;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--ws-space-3);
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--ws-color-icon-soft);
+  border: 1px solid var(--ws-color-border-strong);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 0;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.avatarInitial {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body);
+  font-weight: var(--ws-font-weight-semibold);
+  color: var(--ws-color-text-on-brand);
+}
+
+.menuButton {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: var(--ws-space-1); /* 4px — kebab dot spacing */
+  width: 32px;
+  height: 32px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--ws-color-text);
+}

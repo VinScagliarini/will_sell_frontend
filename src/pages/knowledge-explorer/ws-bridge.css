@@ -1,0 +1,368 @@
+/* ============================================================
+   Bridge DS-AIplus legacy → Will Sell DS v2 (dark theme).
+   Si applica SOLO quando la pagina /knowledge è dentro un body con classe ws-app.
+
+   Permette al Knowledge Explorer di adottare la palette dark v2 senza riscrivere
+   ogni .ke-* nel styles.css. I token --app-*, --brand-*, --ds-* (definiti in
+   src/styles/willsell-brand.css + src/styles/tokens.css) vengono ridefiniti
+   localmente con valori del DS v2.
+
+   Riferimento: docs/superpowers/plans/2026-05-20-plan-6-knowledge-explorer-restyle.md
+   ============================================================ */
+
+.ws-app .ke-app {
+  /* Background semantic */
+  --app-bg:              transparent;            /* lascia passare il radial bg dell'app */
+  --app-surface:         var(--ws-color-surface);
+  --app-border:          var(--ws-color-border);
+  --app-border-soft:     var(--ws-color-border);
+
+  /* Text */
+  --app-text:            var(--ws-color-text);
+  --app-text-muted:      var(--ws-color-text-muted);
+  --app-text-subtle:     var(--ws-color-text-subtle);
+
+  /* Brand teal */
+  --brand:               var(--ws-color-brand);
+  --brand-soft:          rgba(6, 203, 210, 0.18);
+  --brand-deep:          var(--ws-color-brand);              /* deep era #037579 troppo scuro su dark, alziamo a teal pieno */
+  --brand-ink:           var(--ws-color-slate-900);
+  --brand-ink-deep:      var(--ws-color-slate-900);
+  --brand-glow:          var(--ws-color-brand-glow);
+
+  /* Accents semantici */
+  --app-success:         var(--ws-color-success);
+  --app-success-soft:    rgba(6, 203, 210, 0.18);
+  --app-warning:         var(--ws-color-warning);
+  --app-warning-soft:    rgba(253, 184, 75, 0.18);
+  --app-danger:          var(--ws-color-danger);
+  --app-danger-soft:     rgba(242, 116, 111, 0.18);
+  --app-ai-accent:       var(--ws-color-info);
+  --app-ai-accent-soft:  rgba(150, 140, 255, 0.18);
+
+  /* Gradient header */
+  --brand-gradient-ink-card: linear-gradient(180deg, var(--ws-color-slate-900) 0%, #0E1A22 100%);
+
+  /* Tipografia */
+  --ds-font-body:    var(--ws-font-body);
+  --ds-font-display: var(--ws-font-display);
+
+  font-family: var(--ws-font-body);
+  color: var(--ws-color-text);
+}
+
+.ws-app .ke-app .ke-main { color: var(--ws-color-text); }
+
+/* ============================================================
+   FIX TITOLI: i titoli MuseoModerno display erano in --brand-deep
+   (#037579 verde scuro), illeggibili su dark. Forza bianco.
+   ============================================================ */
+.ws-app .ke-app h1,
+.ws-app .ke-app h2,
+.ws-app .ke-app h3,
+.ws-app .ke-app h4,
+.ws-app .ke-app h5,
+.ws-app .ke-app h6 {
+  color: var(--ws-color-text);
+}
+
+/* Titoli card feature dashboard: nome lungo della feature uppercase */
+.ws-app .ke-app .ke-feature-card h2,
+.ws-app .ke-app .ke-feature-card h3 {
+  color: var(--ws-color-text);
+}
+
+/* Numeretti / labels brand-deep → diventano brand teal */
+.ws-app .ke-app .ke-hw-examples-title,
+.ws-app .ke-app .ke-iter-result,
+.ws-app .ke-app .ke-gap-stat.green,
+.ws-app .ke-app .ke-tag-green,
+.ws-app .ke-app .ke-hw-step::before {
+  color: var(--ws-color-brand);
+}
+
+/* ============================================================
+   PILL & BADGE: unifica TUTTI sullo stile outline (border + testo
+   coordinato, sfondo trasparente), stesso pattern del PillTag DS v2.
+   ============================================================ */
+.ws-app .ke-app .ke-pill,
+.ws-app .ke-app .ke-badge,
+.ws-app .ke-app [class*="ke-tag-"] {
+  background: transparent !important;
+  border: 1px solid currentColor;
+  font-weight: var(--ws-font-weight-semibold);
+  border-radius: var(--ws-radius-sm);
+  padding: 4px 10px;
+  font-size: var(--ws-font-size-caption);
+  letter-spacing: 0.02em;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* ke-pill — variants outline */
+.ws-app .ke-app .ke-pill.ke-purple,
+.ws-app .ke-app .ke-pill.purple { color: var(--ws-color-info); border-color: var(--ws-color-info); }
+.ws-app .ke-app .ke-pill.ke-teal,
+.ws-app .ke-app .ke-pill.teal { color: var(--ws-color-brand); border-color: var(--ws-color-brand); }
+.ws-app .ke-app .ke-pill.ke-dark,
+.ws-app .ke-app .ke-pill.dark { color: var(--ws-color-text); border-color: var(--ws-color-border-strong); }
+.ws-app .ke-app .ke-pill.ke-red,
+.ws-app .ke-app .ke-pill.red { color: var(--ws-color-danger); border-color: var(--ws-color-danger); }
+
+/* ke-badge ALTO/MEDIO/BASSO — outline */
+.ws-app .ke-app .ke-badge.ke-green,
+.ws-app .ke-app .ke-badge.green { color: var(--ws-color-success); border-color: var(--ws-color-success); }
+.ws-app .ke-app .ke-badge.ke-orange,
+.ws-app .ke-app .ke-badge.orange { color: var(--ws-color-warning); border-color: var(--ws-color-warning); }
+.ws-app .ke-app .ke-badge.ke-red,
+.ws-app .ke-app .ke-badge.red { color: var(--ws-color-danger); border-color: var(--ws-color-danger); }
+
+/* ke-tag varie — outline */
+.ws-app .ke-app .ke-tag-green { color: var(--ws-color-success); border-color: var(--ws-color-success); }
+.ws-app .ke-app .ke-tag-grey { color: var(--ws-color-text-muted); border-color: var(--ws-color-border-strong); }
+.ws-app .ke-app .ke-tag-chars { color: var(--ws-color-brand); border-color: var(--ws-color-brand); }
+
+/* ============================================================
+   Card / panel surfaces — semi-trasparenti + blur
+   ============================================================ */
+.ws-app .ke-app .ke-feature-card {
+  background: var(--ws-color-surface);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-left: 4px solid var(--ws-color-info);
+}
+
+.ws-app .ke-app .ke-feature-card:hover {
+  background: var(--ws-color-surface-alt);
+}
+
+.ws-app .ke-app .ke-section {
+  background: var(--ws-color-surface);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Input fields su dark */
+.ws-app .ke-app input[type="search"],
+.ws-app .ke-app input[type="text"] {
+  background: var(--ws-color-slate-800);
+  color: var(--ws-color-text);
+  border: 1px solid var(--ws-color-border);
+}
+.ws-app .ke-app input::placeholder { color: var(--ws-color-text-subtle); }
+
+/* Progress ring header — colori ok già */
+.ws-app .ke-app .ke-hero-progress-pct { color: var(--ws-color-text); }
+
+/* Eventuali bg cream-on-light hardcoded → trasparenti */
+.ws-app .ke-app [style*="background:#e8f5e9"],
+.ws-app .ke-app [style*="background:#f5f5f5"],
+.ws-app .ke-app [style*="background:#e3f2fd"] {
+  background: transparent !important;
+}
+
+/* ============================================================
+   POLISH STRUTTURALE (ciclo 2): tipografia display, spacing aerati,
+   hero stile DS v2, navigation stile pill, feature card più alta gerarchia.
+   ============================================================ */
+
+/* Hero principale — gradient teal del DS + tipografia display */
+.ws-app .ke-app .ke-hero {
+  background: var(--ws-gradient-card-feature),
+              linear-gradient(180deg, var(--ws-color-slate-800), var(--ws-color-slate-900));
+  border: 1px solid var(--ws-color-border);
+  border-radius: var(--ws-radius-lg);
+  padding: var(--ws-space-6) var(--ws-space-7);
+  margin-bottom: var(--ws-space-5);
+}
+.ws-app .ke-app .ke-hero-title {
+  font-family: var(--ws-font-display);
+  font-size: 28px;
+  font-weight: var(--ws-font-weight-bold);
+  letter-spacing: var(--ws-letter-spacing-display);
+  text-transform: uppercase;
+  color: var(--ws-color-text);
+}
+.ws-app .ke-app .ke-hero-subtitle {
+  font-size: var(--ws-font-size-body-sm);
+  color: var(--ws-color-text-muted);
+  opacity: 1;
+  margin: var(--ws-space-1) 0 var(--ws-space-4);
+}
+.ws-app .ke-app .ke-hero-stats { color: var(--ws-color-text-muted); }
+.ws-app .ke-app .ke-hero-stats strong { color: var(--ws-color-text); }
+
+/* Tab nav — chip pill stile DS v2 */
+.ws-app .ke-app .ke-nav {
+  background: var(--ws-color-surface);
+  border: 1px solid var(--ws-color-border);
+  border-radius: var(--ws-radius-full);
+  padding: 4px;
+  display: inline-flex;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  margin-bottom: var(--ws-space-5);
+}
+.ws-app .ke-app .ke-nav-list {
+  display: flex;
+  gap: var(--ws-space-1);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.ws-app .ke-app .ke-nav-link {
+  background: transparent;
+  border: none;
+  padding: 6px 16px;
+  border-radius: var(--ws-radius-full);
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body-sm);
+  color: var(--ws-color-text-muted);
+  cursor: pointer;
+  transition: background var(--ws-duration-fast) var(--ws-easing-standard),
+              color var(--ws-duration-fast) var(--ws-easing-standard);
+  white-space: nowrap;
+  text-decoration: none;
+  display: inline-block;
+}
+.ws-app .ke-app .ke-nav-link:hover { background: transparent; color: var(--ws-color-text); text-decoration: none; }
+.ws-app .ke-app .ke-nav-link.is-active {
+  background: var(--ws-color-text);
+  color: var(--ws-color-text-on-brand);
+  font-weight: var(--ws-font-weight-semibold);
+}
+.ws-app .ke-app .ke-nav-link.is-active:hover {
+  background: var(--ws-color-text);
+  color: var(--ws-color-text-on-brand);
+}
+
+/* Feature cards — padding ariosi + hover visibile */
+.ws-app .ke-app .ke-feature-card {
+  padding: var(--ws-space-5) var(--ws-space-5);
+  border-radius: var(--ws-radius-lg);
+  border: 1px solid var(--ws-color-border);
+  border-left: 3px solid var(--ws-color-info);
+  transition: border-color var(--ws-duration-base) var(--ws-easing-standard),
+              transform var(--ws-duration-base) var(--ws-easing-standard);
+}
+.ws-app .ke-app .ke-feature-card:hover {
+  border-color: var(--ws-color-brand);
+  border-left-color: var(--ws-color-brand);
+  transform: translateY(-1px);
+}
+.ws-app .ke-app .ke-feature-card .num {
+  font-family: var(--ws-font-mono);
+  color: var(--ws-color-text-muted);
+}
+.ws-app .ke-app .ke-feature-card h3 {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-h4);
+  font-weight: var(--ws-font-weight-semibold);
+  color: var(--ws-color-text);
+  margin: var(--ws-space-2) 0;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+/* Section card layout */
+.ws-app .ke-app .ke-section {
+  border-radius: var(--ws-radius-lg);
+  padding: var(--ws-space-5);
+  border: 1px solid var(--ws-color-border);
+}
+.ws-app .ke-app .ke-section h3 {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-h4);
+  text-transform: uppercase;
+  letter-spacing: var(--ws-letter-spacing-wide);
+  color: var(--ws-color-text-muted);
+  font-weight: var(--ws-font-weight-semibold);
+}
+
+/* Body text e descrizioni */
+.ws-app .ke-app .ke-body-text { color: var(--ws-color-text); line-height: var(--ws-line-height-normal); }
+
+/* Bg cream-light scriptati inline (es. .ke-tag-green con #e8f5e9) → trasparente */
+.ws-app .ke-app .ke-tag-green,
+.ws-app .ke-app .ke-tag-chars,
+.ws-app .ke-app .ke-tag-grey { background: transparent !important; }
+
+/* Search input — pill stile */
+.ws-app .ke-app input[type="search"],
+.ws-app .ke-app input[type="text"] {
+  border-radius: var(--ws-radius-full);
+  padding: 10px 16px;
+}
+
+/* ============================================================
+   POLISH STRUTTURALE FINALE — header, iterazioni, gap items, books.
+   Coerenza con TopNav globale e palette semantica DS v2.
+   ============================================================ */
+
+/* (a) Header KE — top bar dark coerente con TopNav globale */
+.ws-app .ke-app .ke-header {
+  background: rgba(21, 40, 49, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--ws-color-border);
+  color: var(--ws-color-text);
+}
+.ws-app .ke-app .ke-header h1 { color: var(--ws-color-text); }
+.ws-app .ke-app .ke-header .stats { color: var(--ws-color-text-muted); }
+.ws-app .ke-app .ke-header .stats span {
+  background: var(--ws-color-surface);
+  border: 1px solid var(--ws-color-border);
+  color: var(--ws-color-text);
+}
+
+/* (b) Iterazioni feature detail — numeri e result in brand teal */
+.ws-app .ke-app .ke-iteration-block {
+  background: var(--ws-color-surface);
+  border-left-color: var(--ws-color-info);
+  border-radius: var(--ws-radius-md);
+}
+.ws-app .ke-app .ke-iter-num {
+  background: var(--ws-color-brand);
+  color: var(--ws-color-text-on-brand);
+}
+.ws-app .ke-app .ke-iter-title { color: var(--ws-color-text); }
+.ws-app .ke-app .ke-iter-desc { color: var(--ws-color-text-muted); }
+.ws-app .ke-app .ke-iter-result { color: var(--ws-color-brand); }
+.ws-app .ke-app .ke-iter-sources { border-top-color: var(--ws-color-border); }
+.ws-app .ke-app .ke-iter-source-item { color: var(--ws-color-text-muted); }
+
+/* (c) Gap items — 3 stati con border-left semantico DS v2 */
+.ws-app .ke-app .ke-gap-item {
+  background: var(--ws-color-surface);
+  border-radius: var(--ws-radius-md);
+  border-left-width: 3px;
+  border-left-style: solid;
+}
+.ws-app .ke-app .ke-gap-item.ke-gap-coperto { border-left-color: var(--ws-color-success); }
+.ws-app .ke-app .ke-gap-item.ke-gap-parziale { border-left-color: var(--ws-color-warning); }
+.ws-app .ke-app .ke-gap-item.ke-gap-da_coprire { border-left-color: var(--ws-color-danger); }
+.ws-app .ke-app .ke-gap-icon.coperto { color: var(--ws-color-success); }
+.ws-app .ke-app .ke-gap-icon.parziale { color: var(--ws-color-warning); }
+.ws-app .ke-app .ke-gap-icon.da_coprire { color: var(--ws-color-danger); }
+.ws-app .ke-app .ke-gap-text { color: var(--ws-color-text); }
+.ws-app .ke-app .ke-gap-covered-by { color: var(--ws-color-text-subtle); }
+.ws-app .ke-app .ke-gap-list li { color: var(--ws-color-text); }
+.ws-app .ke-app .ke-gap-progress-bar { background: var(--ws-color-surface-alt); }
+.ws-app .ke-app .ke-gap-stat.green { color: var(--ws-color-success); }
+.ws-app .ke-app .ke-gap-stat.orange { color: var(--ws-color-warning); }
+.ws-app .ke-app .ke-gap-stat.red { color: var(--ws-color-danger); }
+
+/* (d) Books page — card su surface dark con blur */
+.ws-app .ke-app .ke-book-card {
+  background: var(--ws-color-surface);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--ws-color-border);
+  border-radius: var(--ws-radius-md);
+}
+.ws-app .ke-app .ke-book-title { color: var(--ws-color-text); }
+.ws-app .ke-app .ke-book-author { color: var(--ws-color-text-muted); }
+.ws-app .ke-app .ke-book-desc { color: var(--ws-color-text); }
+.ws-app .ke-app .ke-book-isbn { color: var(--ws-color-text-subtle); }
+.ws-app .ke-app .ke-book-price { color: var(--ws-color-brand); }

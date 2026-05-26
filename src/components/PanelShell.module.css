@@ -1,0 +1,11 @@
+.shell {
+  display: flex;
+  align-items: flex-start;
+  min-height: calc(100vh - var(--ws-topnav-height));
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+  padding: var(--ws-space-6) var(--ws-space-7);
+}

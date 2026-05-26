@@ -1,0 +1,73 @@
+/* Glossary */
+.glossaryTerm {
+  border-bottom: 1px dashed currentColor;
+  cursor: help;
+  position: relative;
+  display: inline;
+}
+
+.glossaryTooltip {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-6px);
+  background: var(--ws-color-surface-raised);
+  border: 1px solid var(--ws-color-border-subtle);
+  border-radius: var(--ws-radius-md);
+  padding: var(--ws-space-2) var(--ws-space-3);
+  min-width: 240px;
+  max-width: 360px;
+  z-index: 100;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--ws-color-text-primary);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+  pointer-events: none;
+}
+
+.glossaryTooltip strong {
+  color: var(--ws-color-accent-primary);
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+/* Chip */
+.chipSm, .chipMd {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 9999px;
+  border: 1px solid;
+  font-family: var(--ws-font-body);
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.05s, box-shadow 0.15s;
+}
+
+.chipSm { padding: 3px 9px 3px 7px; font-size: 0.7rem; }
+.chipMd { padding: 4px 12px 4px 8px; font-size: 0.78rem; }
+
+.chipSm:hover, .chipMd:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px color-mix(in srgb, currentColor 20%, transparent);
+}
+
+.chipLabel { white-space: nowrap; }
+
+/* Typology badge */
+.typologySm, .typologyMd {
+  display: inline-block;
+  border-radius: 4px;
+  border: 1px solid;
+  font-family: var(--ws-font-body);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.typologySm { padding: 1px 6px; font-size: 0.62rem; }
+.typologyMd { padding: 2px 8px; font-size: 0.7rem; }

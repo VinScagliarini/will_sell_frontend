@@ -1,0 +1,30 @@
+/* ChoiceList — 2-3 risposte multiple per chat scriptata */
+.list { display: flex; flex-direction: column; gap: var(--ws-space-2); margin-top: var(--ws-space-3); }
+.label {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-label);
+  text-transform: uppercase;
+  letter-spacing: var(--ws-letter-spacing-wide);
+  color: var(--ws-color-text-muted);
+  font-weight: var(--ws-font-weight-semibold);
+  display: block;
+  margin-bottom: var(--ws-space-2);
+}
+.choice {
+  background: var(--ws-color-slate-800);
+  border: 1px solid var(--ws-color-border);
+  border-radius: var(--ws-radius-md);
+  padding: var(--ws-space-3) var(--ws-space-4);
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body-sm);
+  color: var(--ws-color-text);
+  cursor: pointer;
+  text-align: left;
+  transition: background var(--ws-duration-fast) var(--ws-easing-standard),
+              border-color var(--ws-duration-fast) var(--ws-easing-standard);
+  width: 100%;
+}
+.choice:hover {
+  background: var(--ws-color-slate-700);
+  border-color: var(--ws-color-brand);
+}

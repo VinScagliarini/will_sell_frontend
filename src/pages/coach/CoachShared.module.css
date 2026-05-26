@@ -1,0 +1,217 @@
+/* Shared styles per le pages Coach — mobile-shaped 460px */
+.outer { width: 100%; }
+
+.page {
+  max-width: 460px;
+  margin: 0 auto;
+  padding: var(--ws-space-7) var(--ws-space-4) var(--ws-space-7);
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-5);
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-2);
+}
+
+.greetingBrand {
+  font-family: var(--ws-font-display);
+  font-size: var(--ws-font-size-display-sm);
+  font-weight: var(--ws-font-weight-regular);
+  color: var(--ws-color-brand);
+  margin: 0;
+  letter-spacing: var(--ws-letter-spacing-display);
+  line-height: var(--ws-line-height-tight);
+}
+
+.greetingTagline {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-display-sm);
+  font-weight: var(--ws-font-weight-regular);
+  color: var(--ws-color-text);
+  margin: 0;
+  letter-spacing: var(--ws-letter-spacing-display);
+  line-height: var(--ws-line-height-tight);
+}
+
+.simGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--ws-space-3);
+}
+
+.h2 {
+  font-family: var(--ws-font-display);
+  font-size: 24px;
+  font-weight: var(--ws-font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: var(--ws-letter-spacing-display);
+  color: var(--ws-color-text);
+  margin: 0 0 var(--ws-space-2) 0;
+}
+
+.muted {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body-sm);
+  color: var(--ws-color-text-muted);
+  margin: 0;
+  line-height: var(--ws-line-height-normal);
+}
+
+.backRow {
+  display: flex;
+  align-items: center;
+  gap: var(--ws-space-2);
+  margin-bottom: var(--ws-space-3);
+}
+
+.backBtn {
+  background: rgba(255,255,255,0.08);
+  border: none;
+  color: var(--ws-color-text);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+.backBtn:hover { background: rgba(255,255,255,0.14); }
+
+.scenarioMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--ws-space-2);
+  margin-bottom: var(--ws-space-2);
+  flex-wrap: wrap;
+}
+.scenarioTitle {
+  font-family: var(--ws-font-display);
+  font-size: 24px;
+  font-weight: var(--ws-font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: var(--ws-letter-spacing-display);
+  color: var(--ws-color-text);
+  margin: 0;
+  line-height: var(--ws-line-height-tight);
+}
+
+.actionRow {
+  display: flex;
+  align-items: center;
+  gap: var(--ws-space-2);
+  margin-top: var(--ws-space-3);
+}
+
+.progressBox {
+  background: var(--ws-color-slate-800);
+  border: 1px solid var(--ws-color-border);
+  border-radius: var(--ws-radius-md);
+  padding: var(--ws-space-3) var(--ws-space-4);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body-sm);
+  color: var(--ws-color-text-muted);
+}
+.progressBox strong { color: var(--ws-color-text); font-weight: var(--ws-font-weight-semibold); }
+
+.transcriptScroll {
+  display: flex;
+  flex-direction: column;
+}
+
+.debriefBox {
+  background: var(--ws-color-slate-800);
+  border: 1px solid var(--ws-color-border);
+  border-radius: var(--ws-radius-lg);
+  padding: var(--ws-space-5);
+  color: var(--ws-color-text);
+  white-space: pre-line;
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body);
+  line-height: var(--ws-line-height-normal);
+}
+
+.highlightsList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-2);
+}
+.highlight {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--ws-space-2);
+  padding: var(--ws-space-3);
+  background: var(--ws-color-surface);
+  border-radius: var(--ws-radius-md);
+  border-left: 3px solid var(--ws-color-text-muted);
+}
+.highlight.positive { border-left-color: var(--ws-color-success); }
+.highlight.negative { border-left-color: var(--ws-color-danger); }
+.highlight .turn {
+  font-family: var(--ws-font-mono);
+  font-size: var(--ws-font-size-caption);
+  color: var(--ws-color-text-muted);
+  flex-shrink: 0;
+}
+.highlight .reason {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body-sm);
+  color: var(--ws-color-text);
+}
+
+.tipBox {
+  background: var(--ws-color-surface);
+  border-radius: var(--ws-radius-md);
+  padding: var(--ws-space-3) var(--ws-space-4);
+  margin-bottom: var(--ws-space-2);
+}
+.tipLabel {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-label);
+  font-weight: var(--ws-font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: var(--ws-letter-spacing-wide);
+  color: var(--ws-color-brand);
+  margin-bottom: var(--ws-space-1);
+}
+.tipText {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body-sm);
+  color: var(--ws-color-text);
+  margin: 0;
+}
+.tipPrinciple {
+  font-family: var(--ws-font-mono);
+  font-size: var(--ws-font-size-caption);
+  color: var(--ws-color-text-muted);
+  margin-top: var(--ws-space-1);
+}
+
+.brandAlignmentBox {
+  background: var(--ws-color-surface);
+  border-radius: var(--ws-radius-md);
+  padding: var(--ws-space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-3);
+}
+.brandRow {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-1);
+}
+.brandLabel {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body-sm);
+  color: var(--ws-color-text-muted);
+  display: flex;
+  justify-content: space-between;
+}
+.brandLabel strong { color: var(--ws-color-text); font-weight: var(--ws-font-weight-semibold); }

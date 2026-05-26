@@ -1,0 +1,41 @@
+/* ProgressBar — pattern Figma "Punteggio generale" + track teal pieno + tail scuro */
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-2);
+  width: 100%;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ws-space-2);
+}
+
+.label {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body-sm);
+  color: var(--ws-color-text-muted);
+}
+
+.value {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body-sm);
+  color: var(--ws-color-text);
+  font-weight: var(--ws-font-weight-bold);
+}
+
+.track {
+  height: 6px;
+  background: var(--ws-color-slate-700);
+  border-radius: var(--ws-radius-full);
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  background: var(--ws-color-brand);
+  border-radius: var(--ws-radius-full);
+  transition: width var(--ws-duration-slow) var(--ws-easing-emphasized);
+}

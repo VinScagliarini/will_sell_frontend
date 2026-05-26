@@ -1,0 +1,418 @@
+/* MetapromptDetail.module.css — DS-aligned, riusa Card/Button del DS.
+   Solo overlay styling per: hero, metaprompt box dark, touchpoint, evolution. */
+
+.page {
+  padding: var(--ws-space-5) var(--ws-space-5) var(--ws-space-6);
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-3);
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ws-space-1);
+  background: transparent;
+  border: 0;
+  color: var(--ws-color-text-muted);
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body-sm);
+  cursor: pointer;
+  padding: var(--ws-space-1) 0;
+  margin-bottom: var(--ws-space-3);
+}
+
+.backLink:hover {
+  color: var(--ws-color-text);
+}
+
+/* ─── HERO ─── */
+.heroCard {
+  display: flex;
+  align-items: center;
+  gap: var(--ws-space-4);
+  padding: var(--ws-space-4);
+  background: var(--ws-color-surface);
+  border: 1px solid var(--ws-color-border);
+  border-radius: var(--ws-radius-lg);
+}
+
+.bigIcon {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--ws-radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.headerText {
+  min-width: 0;
+  flex: 1;
+}
+
+.headerEyebrow {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-caption, 0.72rem);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ws-color-text-muted);
+  font-weight: var(--ws-font-weight-semibold);
+  margin: 0 0 4px 0;
+}
+
+.title {
+  font-family: var(--ws-font-display);
+  font-size: var(--ws-font-size-h2, 1.75rem);
+  font-weight: var(--ws-font-weight-bold);
+  color: var(--ws-color-text);
+  margin: 0 0 6px 0;
+  line-height: var(--ws-line-height-tight);
+}
+
+.roleShort {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body-sm);
+  color: var(--ws-color-text-muted);
+  margin: 0 0 var(--ws-space-2) 0;
+  line-height: var(--ws-line-height-normal);
+}
+
+.heroMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ws-space-2);
+  align-items: center;
+}
+
+.metaPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: var(--ws-font-size-caption, 0.7rem);
+  color: var(--ws-color-text-muted);
+  background: var(--ws-color-surface-alt);
+  border: 1px solid var(--ws-color-border);
+  padding: 3px 8px;
+  border-radius: var(--ws-radius-full);
+}
+
+/* ─── BADGES ─── */
+.badgeLive,
+.badgeEvolving,
+.badgeTBD,
+.badgeNew {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: var(--ws-radius-full);
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-caption, 0.66rem);
+  font-weight: var(--ws-font-weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.badgeLive {
+  background: color-mix(in srgb, var(--ws-color-success) 18%, transparent);
+  color: var(--ws-color-success);
+}
+
+.badgeEvolving {
+  background: color-mix(in srgb, var(--ws-color-warning) 18%, transparent);
+  color: var(--ws-color-warning);
+}
+
+.badgeTBD {
+  background: var(--ws-color-surface-alt);
+  color: var(--ws-color-text-muted);
+  border: 1px solid var(--ws-color-border);
+}
+
+.badgeNew {
+  background: color-mix(in srgb, var(--ws-color-brand) 22%, transparent);
+  color: var(--ws-color-brand);
+  border: 1px solid color-mix(in srgb, var(--ws-color-brand) 50%, transparent);
+}
+
+/* ─── METAPROMPT OPERATIVO box DARK elevato ─── */
+.metapromptBoxHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ws-space-2);
+  color: var(--ws-color-text);
+}
+
+.metapromptBoxTitle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ws-space-2);
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body);
+  color: var(--ws-color-text);
+}
+
+.metapromptBoxTitle strong {
+  font-weight: var(--ws-font-weight-semibold);
+}
+
+.metapromptBoxMeta {
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: var(--ws-font-size-caption, 0.75rem);
+  color: var(--ws-color-text-muted);
+}
+
+.metapromptBoxActions {
+  display: flex;
+  gap: var(--ws-space-1);
+}
+
+.metapromptCode {
+  margin: var(--ws-space-3) 0 0 0;
+  padding: var(--ws-space-3) var(--ws-space-4);
+  max-height: 520px;
+  overflow: auto;
+  background: var(--ws-color-slate-900, #0b1018);
+  border: 1px solid var(--ws-color-border);
+  border-radius: var(--ws-radius-md);
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: var(--ws-font-size-body-sm);
+  line-height: var(--ws-line-height-normal);
+  color: var(--ws-color-text);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.metapromptCode code {
+  font-family: inherit;
+  background: none;
+  padding: 0;
+  color: inherit;
+}
+
+/* ─── SECTIONS (sotto le Card del DS) ─── */
+.sectionTitle {
+  display: flex;
+  align-items: center;
+  gap: var(--ws-space-2);
+  margin-bottom: var(--ws-space-2);
+}
+
+.sectionTitle h2 {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-h4, 1.15rem);
+  font-weight: var(--ws-font-weight-semibold);
+  margin: 0;
+  color: var(--ws-color-text);
+  line-height: var(--ws-line-height-tight);
+}
+
+.sectionSubtitle {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body-sm);
+  color: var(--ws-color-text-muted);
+  margin: 0 0 var(--ws-space-3) 0;
+  line-height: var(--ws-line-height-normal);
+}
+
+.sectionBody {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body);
+  line-height: var(--ws-line-height-relaxed, 1.7);
+  color: var(--ws-color-text);
+  margin: 0;
+}
+
+/* ─── TOUCHPOINT LIST (Dove interviene) ─── */
+.touchpointList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-3);
+}
+
+.touchpoint {
+  background: var(--ws-color-surface-alt);
+  border-left: 3px solid var(--accent, var(--ws-color-brand));
+  padding: var(--ws-space-3) var(--ws-space-4);
+  border-radius: var(--ws-radius-md);
+}
+
+.touchpointWhere {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body);
+  font-weight: var(--ws-font-weight-semibold);
+  color: var(--ws-color-text);
+  margin-bottom: var(--ws-space-2);
+}
+
+.touchpointWhen,
+.touchpointRole {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body-sm);
+  color: var(--ws-color-text-muted);
+  line-height: var(--ws-line-height-normal);
+  margin-bottom: 4px;
+}
+
+.touchpointRole {
+  margin-bottom: 0;
+}
+
+.touchpointWhen strong,
+.touchpointRole strong {
+  color: var(--ws-color-text);
+  font-weight: var(--ws-font-weight-semibold);
+}
+
+.crossLinkRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ws-space-2);
+  margin-top: var(--ws-space-3);
+  padding-top: var(--ws-space-3);
+  border-top: 1px solid var(--ws-color-border);
+}
+
+.crossLinkBlock {
+  margin-top: var(--ws-space-4);
+  padding-top: var(--ws-space-4);
+  border-top: 1px solid var(--ws-color-border);
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-3);
+}
+
+.crossLinkGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-2);
+}
+
+.crossLinkLabel {
+  font-size: 0.72rem;
+  font-weight: var(--ws-font-weight-semibold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ws-color-text-muted);
+}
+
+.crossLinkChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ws-space-2);
+}
+
+.crossLinkChip {
+  --chip-color: var(--accent, var(--ws-color-accent-primary));
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: color-mix(in srgb, var(--chip-color) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--chip-color) 35%, transparent);
+  border-radius: 999px;
+  color: var(--ws-color-text);
+  font-family: var(--ws-font-body);
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+  text-align: left;
+}
+
+.crossLinkChip:hover {
+  background: color-mix(in srgb, var(--chip-color) 18%, transparent);
+  border-color: color-mix(in srgb, var(--chip-color) 60%, transparent);
+  transform: translateY(-1px);
+}
+
+.crossLinkChipEyebrow {
+  font-size: 0.68rem;
+  font-weight: var(--ws-font-weight-semibold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--chip-color);
+}
+
+.crossLinkChipTitle {
+  font-size: 0.86rem;
+  font-weight: var(--ws-font-weight-medium);
+  color: var(--ws-color-text);
+}
+
+/* ─── EVOLUTION (collapsible) ─── */
+.evolutionToggle {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ws-space-3);
+  text-align: left;
+  color: var(--ws-color-text);
+}
+
+.evolutionCount {
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: var(--ws-font-size-caption, 0.7rem);
+  color: var(--ws-color-text-muted);
+  margin-left: auto;
+  padding: 2px 8px;
+  background: var(--ws-color-surface-alt);
+  border-radius: var(--ws-radius-full);
+}
+
+.evolutionContent {
+  margin-top: var(--ws-space-3);
+  padding-top: var(--ws-space-3);
+  border-top: 1px solid var(--ws-color-border);
+}
+
+.evolutionList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-3);
+}
+
+.evolutionItem {
+  display: flex;
+  gap: var(--ws-space-3);
+  align-items: flex-start;
+}
+
+.evolutionDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 6px;
+}
+
+.evolutionIter {
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: var(--ws-font-size-body-sm);
+  color: var(--ws-color-text);
+  font-weight: var(--ws-font-weight-semibold);
+  letter-spacing: 0.04em;
+}
+
+.evolutionChange {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body-sm);
+  color: var(--ws-color-text-muted);
+  line-height: var(--ws-line-height-normal);
+  margin: 4px 0 0 0;
+}
+

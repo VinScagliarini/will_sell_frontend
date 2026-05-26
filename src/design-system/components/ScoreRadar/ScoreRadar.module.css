@@ -1,0 +1,15 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--ws-space-4);
+}
+.svg { max-width: 320px; width: 100%; height: auto; }
+.labelText { font-family: var(--ws-font-body); font-size: var(--ws-font-size-caption); fill: var(--ws-color-text-muted); text-transform: uppercase; letter-spacing: 0.06em; }
+.valueText { font-family: var(--ws-font-body); font-size: 11px; fill: var(--ws-color-text); font-weight: var(--ws-font-weight-bold); }
+.overallBox { text-align: center; }
+.overallLabel { font-family: var(--ws-font-body); font-size: var(--ws-font-size-label); color: var(--ws-color-text-muted); text-transform: uppercase; letter-spacing: var(--ws-letter-spacing-wide); display: block; margin-bottom: var(--ws-space-1); font-weight: var(--ws-font-weight-semibold); }
+.overallValue { font-family: var(--ws-font-display); font-size: 48px; color: var(--ws-color-brand); font-weight: var(--ws-font-weight-bold); line-height: 1; letter-spacing: var(--ws-letter-spacing-display); }
+.delta { font-family: var(--ws-font-body); font-size: var(--ws-font-size-body); margin-top: var(--ws-space-2); }
+.deltaPositive { color: var(--ws-color-success); }
+.deltaNegative { color: var(--ws-color-danger); }

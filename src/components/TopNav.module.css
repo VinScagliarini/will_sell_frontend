@@ -1,0 +1,76 @@
+/* TopNav stile Figma WS_menu_mobile (72px) — dark, logo WILLSELL + avatar + menu */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(21, 40, 49, 0.78);
+  border-bottom: 1px solid var(--ws-color-border);
+  padding: var(--ws-space-4) var(--ws-space-4);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: var(--ws-space-5);
+}
+
+.brand {
+  font-family: var(--ws-font-display);
+  font-weight: var(--ws-font-weight-bold);
+  font-size: 22px;
+  letter-spacing: var(--ws-letter-spacing-display);
+  text-transform: uppercase;
+  color: var(--ws-color-text);
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  white-space: nowrap;
+  line-height: 1;
+}
+
+.links {
+  display: flex;
+  gap: var(--ws-space-1);
+  flex: 1;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.links::-webkit-scrollbar { display: none; }
+
+.link {
+  background: transparent;
+  border: none;
+  padding: 8px 14px;
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body-sm);
+  color: var(--ws-color-text-muted);
+  cursor: pointer;
+  border-radius: var(--ws-radius-full);
+  transition: background var(--ws-duration-fast) var(--ws-easing-standard),
+              color var(--ws-duration-fast) var(--ws-easing-standard);
+  white-space: nowrap;
+}
+
+.link:hover { background: var(--ws-color-surface); color: var(--ws-color-text); }
+
+.linkActive {
+  background: var(--ws-color-text);
+  color: var(--ws-color-text-on-brand);
+  font-weight: var(--ws-font-weight-semibold);
+}
+.linkActive:hover { background: var(--ws-color-text); color: var(--ws-color-text-on-brand); }
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  /* WHY: brand salmon avatar placeholder — matches Figma WS_menu_mobile spec, no --ws-gradient token covers this hue */
+  background: linear-gradient(160deg, #F4ABA6 0%, #F2746F 100%);
+  flex-shrink: 0;
+}

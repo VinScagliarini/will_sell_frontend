@@ -1,0 +1,17 @@
+{
+  "scenario_id": "sim-cliente-coppia-bambini",
+  "approach_score": 66,
+  "discovery_score": 70,
+  "presentation_score": 72,
+  "objections_score": 62,
+  "closing_score": 68,
+  "overall_score": 68,
+  "delta_vs_previous": 4,
+  "coaching_tips": [
+    { "dimension": "approach", "tip": "Aggiungi validazione emotiva ogni 2 domande nel discovery", "principle": "Performative communication" },
+    { "dimension": "closing", "tip": "Esplicita range di costo a fine sessione", "principle": "Transparency CVB" }
+  ],
+  "brand_alignment": {
+    "tone_match": 72, "value_proposition": 76, "donts_compliance": 90, "emotional": 64, "price_positioning": 60
+  }
+}

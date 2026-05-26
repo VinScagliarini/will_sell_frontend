@@ -1,0 +1,89 @@
+.box {
+  background: var(--ws-color-surface-raised);
+  border: 1px solid var(--ws-color-border-subtle);
+  border-radius: var(--ws-radius-lg);
+  overflow: hidden;
+  margin-bottom: var(--ws-space-4);
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ws-space-3);
+  padding: var(--ws-space-2) var(--ws-space-3);
+  border-bottom: 1px solid var(--ws-color-border-subtle);
+  background: color-mix(in srgb, var(--ws-color-surface-raised) 60%, transparent);
+}
+
+.titles {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.label {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-label);
+  text-transform: uppercase;
+  letter-spacing: var(--ws-letter-spacing-wide);
+  color: var(--ws-color-text-muted);
+  font-weight: 600;
+}
+
+.filename {
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: 0.78rem;
+  color: var(--ws-color-text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.copyBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--ws-color-accent-primary);
+  border: none;
+  border-radius: 9999px;
+  color: #fff;
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-label);
+  font-weight: 600;
+  padding: 4px 14px;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.15s, transform 0.05s;
+}
+
+.copyBtn:hover {
+  background: color-mix(in srgb, var(--ws-color-accent-primary) 85%, white);
+}
+
+.copyBtn:active {
+  transform: scale(0.97);
+}
+
+.pre {
+  margin: 0;
+  padding: var(--ws-space-3);
+  max-height: 360px;
+  overflow: auto;
+  background: color-mix(in srgb, var(--ws-color-surface-raised) 80%, black 5%);
+  font-family: var(--ws-font-mono, ui-monospace, monospace);
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: var(--ws-color-text-primary);
+  white-space: pre;
+  tab-size: 2;
+}
+
+.pre code {
+  font-family: inherit;
+  background: none;
+  padding: 0;
+  font-size: inherit;
+  color: inherit;
+}

@@ -1,0 +1,10 @@
+{
+  "scenario_id": "sim-cliente-coppia-bambini",
+  "hints": [
+    { "turn": 1, "text": "Famiglia prima volta all'estero. Probabilmente ansia + entusiasmo. Ascolta cosa li preoccupa.", "rule": "Vietato pressare con scadenze artificiali" },
+    { "turn": 2, "text": "Hanno detto 'sicurezza' e 'rilassarsi'. Sono due bisogni diversi — esplora quale viene prima.", "rule": null },
+    { "turn": 3, "text": "Il budget è entrato in scena. Non saltare al pricing — chiedi cosa NON è negoziabile per loro.", "rule": null },
+    { "turn": 4, "text": "Hanno detto 'tranquillità nostra' come priorità. Adesso puoi presentare con un angolo preciso.", "rule": "Proporre 1 sola offerta finale" },
+    { "turn": 5, "text": "'Possiamo pensarci' = scaramantica, non chiusura. Stabilisci un follow-up concreto.", "rule": null }
+  ]
+}

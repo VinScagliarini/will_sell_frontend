@@ -1,0 +1,82 @@
+/* Card con gradient blob — pattern Figma HOMEPAGE cards (Cliente/Offerta/Missione).
+   Background dark slate + blob colorato in basso a destra/sinistra. */
+.card {
+  background: var(--ws-color-slate-800);
+  border: 1px solid var(--ws-color-border);
+  border-radius: var(--ws-radius-lg);
+  padding: var(--ws-space-4);
+  position: relative;
+  overflow: hidden;
+  color: var(--ws-color-text);
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: border-color var(--ws-duration-base) var(--ws-easing-standard),
+              transform var(--ws-duration-base) var(--ws-easing-standard);
+}
+.card:hover { border-color: var(--ws-color-brand); }
+.card:active { transform: scale(0.99); }
+
+.cliente { background-image: var(--ws-blob-cliente), linear-gradient(180deg, var(--ws-color-slate-800), var(--ws-color-slate-900)); }
+.offerta { background-image: var(--ws-blob-offerta), linear-gradient(180deg, var(--ws-color-slate-800), var(--ws-color-slate-900)); }
+.missione { background-image: var(--ws-blob-missione), linear-gradient(180deg, var(--ws-color-slate-800), var(--ws-color-slate-900)); }
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: var(--ws-space-4);
+  gap: var(--ws-space-2);
+  position: relative;
+  z-index: 2;
+}
+
+.arrow {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.10);
+  border-radius: 50%;
+  color: var(--ws-color-text);
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.body {
+  position: relative;
+  z-index: 2;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--ws-space-2);
+}
+
+.title {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-h4);
+  font-weight: var(--ws-font-weight-bold);
+  color: var(--ws-color-text);
+  margin: 0;
+  line-height: var(--ws-line-height-tight);
+}
+
+.description {
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-font-size-body-sm);
+  color: var(--ws-color-text-muted);
+  margin: 0;
+  line-height: var(--ws-line-height-normal);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ws-space-1);
+  margin-top: auto;
+  padding-top: var(--ws-space-3);
+  position: relative;
+  z-index: 2;
+}
